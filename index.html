@@ -1,0 +1,1739 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formation IA + Cashflow à Jacmel | GOCONNECT IA ACADÉMIE</title>
+    <meta name="description" content="Apprends à utiliser ChatGPT et Google Gemini pour gagner du temps, développer tes compétences numériques et créer de la valeur. Dimanche 27 décembre 2026 au Lycée Pinchinat, Jacmel.">
+    
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        gc: {
+                            navy: '#06142E',
+                            blue: '#0A2463',
+                            teal: '#00B4D8',
+                            green: '#10B981',
+                            lime: '#A3E635',
+                            yellow: '#FACC15',
+                            yellowHover: '#EAB308'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Animations & Subtle Visual Polish */
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(250, 204, 21, 0.45); }
+            50% { box-shadow: 0 0 0 12px rgba(250, 204, 21, 0); }
+        }
+        .btn-cta-glow {
+            animation: pulseGlow 2.5s infinite;
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 80% 20%, rgba(0, 180, 216, 0.18) 0%, transparent 45%),
+                        radial-gradient(circle at 10% 80%, rgba(16, 185, 129, 0.15) 0%, transparent 45%),
+                        linear-gradient(135deg, #040D21 0%, #07193D 55%, #0A2463 100%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+        .grid-pattern {
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-gc-teal selection:text-white">
+
+    <!-- =====================================================================
+         TOP ANNOUNCEMENT BAR (CONVERSION & URGENCY - INSPIRED BY HIGH-CONVERTING FUNNELS)
+    ====================================================================== -->
+    <div class="bg-gc-yellow text-gc-navy py-2 px-4 text-center text-xs sm:text-sm font-bold tracking-wide shadow-sm">
+        <span data-i18n="top_banner">📍 SESSION PRÉSENTIELLE À JACMEL — DIMANCHE 27 DÉCEMBRE 2026 | LYCÉE PINCHINAT (10H AM – 2H PM) • PLACES LIMITÉES</span>
+    </div>
+
+    <!-- =====================================================================
+         NAVIGATION BAR + OFFICIAL GOCONNECT IA ACADÉMIE SVG LOGO
+    ====================================================================== -->
+    <header class="sticky top-0 z-40 bg-gc-navy/95 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Official Brand Identity Logo (Faithful Vector Recreation) -->
+            <a href="#" class="flex items-center gap-3 group focus:outline-none">
+                <div class="relative w-12 h-10 flex-shrink-0">
+                    <svg viewBox="0 0 120 90" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full drop-shadow-md">
+                        <defs>
+                            <linearGradient id="gcGradLeft" x1="10" y1="20" x2="60" y2="75" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#00B4D8"/>
+                                <stop offset="55%" stop-color="#0077B6"/>
+                                <stop offset="100%" stop-color="#10B981"/>
+                            </linearGradient>
+                            <linearGradient id="gcGradRight" x1="60" y1="15" x2="110" y2="75" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#00E5FF"/>
+                                <stop offset="50%" stop-color="#10B981"/>
+                                <stop offset="100%" stop-color="#A3E635"/>
+                            </linearGradient>
+                        </defs>
+                        <!-- Left Interlocking Swoosh -->
+                        <path d="M54 22C34 14 14 26 14 46C14 66 34 78 54 70C42 64 36 55 36 46C36 37 42 28 54 22Z" fill="url(#gcGradLeft)"/>
+                        <path d="M58 32C44 32 34 40 34 52C34 64 46 72 60 68C51 62 48 56 48 50C48 42 52 36 58 32Z" fill="#00B4D8" opacity="0.85"/>
+                        <!-- Right Interlocking Swoosh -->
+                        <path d="M66 68C86 76 106 64 106 44C106 24 86 12 66 20C78 26 84 35 84 44C84 53 78 62 66 68Z" fill="url(#gcGradRight)"/>
+                        <path d="M62 58C76 58 86 50 86 38C86 26 74 18 60 22C69 28 72 34 72 40C72 48 68 54 62 58Z" fill="#A3E635" opacity="0.9"/>
+                        <!-- AI Neural Node Accent -->
+                        <circle cx="96" cy="14" r="3" fill="#FFFFFF"/>
+                        <circle cx="108" cy="20" r="2.5" fill="#A3E635"/>
+                        <circle cx="102" cy="28" r="2.5" fill="#00E5FF"/>
+                        <line x1="96" y1="14" x2="108" y2="20" stroke="#FFFFFF" stroke-width="1.2"/>
+                        <line x1="108" y1="20" x2="102" y2="28" stroke="#FFFFFF" stroke-width="1.2"/>
+                        <line x1="96" y1="14" x2="102" y2="28" stroke="#FFFFFF" stroke-width="1.2"/>
+                    </svg>
+                </div>
+                <div class="flex flex-col">
+                    <div class="font-display font-black text-lg sm:text-xl tracking-tight leading-none">
+                        <span class="text-gc-teal">GOCON</span><span class="text-gc-lime">NECT</span>
+                    </div>
+                    <span class="text-[10px] sm:text-xs font-bold tracking-[0.22em] text-white uppercase mt-0.5">IA ACADÉMIE</span>
+                    <span class="hidden sm:block text-[8px] tracking-[0.16em] text-slate-300 uppercase">Apprendre • Créer • Réussir</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-200">
+                <a href="#problemes" class="hover:text-gc-teal transition" data-i18n="nav_why">Pourquoi l'IA ?</a>
+                <a href="#programme" class="hover:text-gc-teal transition" data-i18n="nav_program">Programme (9 Modules)</a>
+                <a href="#infos" class="hover:text-gc-teal transition" data-i18n="nav_infos">Infos & Tarif</a>
+                <a href="#faq" class="hover:text-gc-teal transition" data-i18n="nav_faq">FAQ</a>
+            </nav>
+
+            <!-- Language Switcher & Action CTA -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <!-- FR / HT Toggle -->
+                <div class="inline-flex rounded-lg bg-white/10 p-1 border border-white/15" role="group" aria-label="Sélecteur de langue">
+                    <button type="button" id="btn-lang-fr" onclick="setLanguage('fr')" class="px-2.5 py-1 rounded-md text-xs font-bold bg-gc-teal text-gc-navy transition">FR</button>
+                    <button type="button" id="btn-lang-ht" onclick="setLanguage('ht')" class="px-2.5 py-1 rounded-md text-xs font-bold text-white hover:text-gc-lime transition">KREYÒL</button>
+                </div>
+
+                <!-- Primary Header CTA -->
+                <a href="#inscription" class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-gc-yellow hover:bg-gc-yellowHover text-gc-navy font-extrabold text-xs sm:text-sm transition shadow-lg">
+                    <span data-i18n="nav_cta">S'INSCRIRE</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- =====================================================================
+             SECTION 1 — HERO / ACCROCHE PRINCIPALE
+        ====================================================================== -->
+        <section class="hero-gradient grid-pattern relative overflow-hidden pt-10 pb-16 sm:pt-16 sm:pb-24 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                
+                <!-- Top Cohort Badge -->
+                <div class="flex flex-wrap items-center gap-3 mb-6">
+                    <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gc-teal/20 border border-gc-teal/40 text-gc-teal text-xs sm:text-sm font-bold uppercase tracking-wider">
+                        <span class="w-2 h-2 rounded-full bg-gc-lime animate-ping"></span>
+                        <span data-i18n="hero_badge">FORMATION PRATIQUE : IA + CASHFLOW</span>
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 text-gc-yellow text-xs font-semibold">
+                        🇭🇹 <span data-i18n="hero_city_tag">Jacmel ap pran direksyon avèk IA !</span>
+                    </span>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                    <!-- Left Copywriting Column -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <h1 class="font-display font-black text-3xl sm:text-5xl lg:text-[3.35rem] leading-[1.12] tracking-tight text-white" data-i18n="hero_title">
+                            L'INTELLIGENCE ARTIFICIELLE N'EST PLUS LE FUTUR. <span class="text-transparent bg-clip-text bg-gradient-to-r from-gc-teal via-gc-lime to-gc-yellow">C'EST TON AVANTAGE AUJOURD'HUI.</span>
+                        </h1>
+
+                        <p class="text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl" data-i18n="hero_subtitle">
+                            Apprends à utiliser <strong>ChatGPT</strong> et <strong>Google Gemini</strong> pour gagner du temps, développer tes compétences numériques et découvrir comment l'intelligence artificielle peut soutenir tes projets professionnels et entrepreneuriaux.
+                        </p>
+
+                        <!-- Event Key Metadata Grid -->
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+                            <div class="glass-card rounded-2xl p-3.5">
+                                <p class="text-[11px] uppercase tracking-wider text-gc-teal font-bold" data-i18n="meta_date_lbl">Date</p>
+                                <p class="text-sm font-extrabold text-white mt-0.5" data-i18n="meta_date_val">Dim. 27 Déc. 2026</p>
+                            </div>
+                            <div class="glass-card rounded-2xl p-3.5">
+                                <p class="text-[11px] uppercase tracking-wider text-gc-teal font-bold" data-i18n="meta_time_lbl">Heure</p>
+                                <p class="text-sm font-extrabold text-white mt-0.5">10h AM – 2h PM</p>
+                            </div>
+                            <div class="glass-card rounded-2xl p-3.5">
+                                <p class="text-[11px] uppercase tracking-wider text-gc-teal font-bold" data-i18n="meta_loc_lbl">Lieu</p>
+                                <p class="text-sm font-extrabold text-white mt-0.5">Lycée Pinchinat, Jacmel</p>
+                            </div>
+                            <div class="glass-card rounded-2xl p-3.5 border-gc-yellow/40 bg-gc-yellow/10">
+                                <p class="text-[11px] uppercase tracking-wider text-gc-yellow font-bold" data-i18n="meta_price_lbl">Participation</p>
+                                <p class="text-base font-black text-gc-yellow mt-0.5">1500 GDES</p>
+                            </div>
+                        </div>
+
+                        <!-- Dual Action Buttons -->
+                        <div class="flex flex-col sm:flex-row gap-4 pt-3">
+                            <a href="#inscription" class="btn-cta-glow inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-gc-yellow hover:bg-gc-yellowHover text-gc-navy font-display font-extrabold text-sm sm:text-base tracking-wide transition transform hover:-translate-y-0.5 shadow-xl">
+                                <span data-i18n="hero_cta_primary">JE M'INSCRIS À LA FORMATION</span>
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                            </a>
+                            <a href="#programme" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-sm sm:text-base transition">
+                                <span data-i18n="hero_cta_secondary">DÉCOUVRIR LE PROGRAMME</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Hero Visual Column (Young Entrepreneur working with AI on laptop) -->
+                    <div class="lg:col-span-5">
+                        <div class="relative rounded-3xl p-2 bg-gradient-to-br from-gc-teal via-gc-green to-gc-yellow shadow-2xl">
+                            <div class="relative rounded-2xl overflow-hidden bg-gc-navy aspect-[4/3]">
+                                <img 
+                                    src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=80" 
+                                    alt="Jeune entrepreneur travaillant avec l'intelligence artificielle sur un ordinateur"
+                                    onerror="this.onerror=null; this.src='https://placehold.co/800x600/0A2463/00B4D8?text=GOCONNECT+IA+ACADEMIE';"
+                                    class="w-full h-full object-cover object-center opacity-95"
+                                />
+                                <div class="absolute inset-0 bg-gradient-to-t from-gc-navy via-gc-navy/30 to-transparent"></div>
+                                
+                                <!-- Overlay Tools Strip -->
+                                <div class="absolute bottom-4 left-4 right-4 glass-card rounded-xl p-3.5 flex items-center justify-between">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-10 h-10 rounded-xl bg-gc-green/20 border border-gc-green/50 flex items-center justify-center text-gc-lime font-bold">
+                                            AI
+                                        </div>
+                                        <div>
+                                            <p class="text-xs font-bold text-white" data-i18n="hero_card_title">Outils maîtrisés en atelier</p>
+                                            <p class="text-xs text-gc-teal font-semibold">ChatGPT • Google Gemini • Prompting</p>
+                                        </div>
+                                    </div>
+                                    <span class="px-2.5 py-1 rounded-lg bg-gc-lime text-gc-navy text-xs font-black">100% PRATIQUE</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 2 — LES PROBLÈMES DE TON PUBLIC (AGITATION & EMPATHIE)
+        ====================================================================== -->
+        <section id="problemes" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-14">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-blue-50 text-gc-blue text-xs font-extrabold uppercase tracking-wider mb-3" data-i18n="sec2_tag">CONSTAT ACTUEL</span>
+                    <h2 class="font-display font-black text-2xl sm:text-4xl text-gc-navy leading-tight" data-i18n="sec2_title">
+                        TU VEUX AVANCER, MAIS TU NE SAIS PAS ENCORE COMMENT UTILISER L'IA ?
+                    </h2>
+                </div>
+
+                <!-- 5 Pain Points Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Pain 1 -->
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-gc-teal transition shadow-sm">
+                        <div class="w-11 h-11 rounded-xl bg-red-50 text-red-600 flex items-center justify-center mb-4 font-bold text-lg">01</div>
+                        <p class="text-slate-700 font-semibold leading-relaxed" data-i18n="pain_1">
+                            Tu entends parler de l'intelligence artificielle sans savoir par où commencer.
+                        </p>
+                    </div>
+                    <!-- Pain 2 -->
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-gc-teal transition shadow-sm">
+                        <div class="w-11 h-11 rounded-xl bg-red-50 text-red-600 flex items-center justify-center mb-4 font-bold text-lg">02</div>
+                        <p class="text-slate-700 font-semibold leading-relaxed" data-i18n="pain_2">
+                            Tu perds du temps dans les tâches répétitives au lieu de te concentrer sur l'essentiel.
+                        </p>
+                    </div>
+                    <!-- Pain 3 -->
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-gc-teal transition shadow-sm">
+                        <div class="w-11 h-11 rounded-xl bg-red-50 text-red-600 flex items-center justify-center mb-4 font-bold text-lg">03</div>
+                        <p class="text-slate-700 font-semibold leading-relaxed" data-i18n="pain_3">
+                            Tu souhaites développer une activité numérique solide et moderne.
+                        </p>
+                    </div>
+                    <!-- Pain 4 -->
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-gc-teal transition shadow-sm">
+                        <div class="w-11 h-11 rounded-xl bg-red-50 text-red-600 flex items-center justify-center mb-4 font-bold text-lg">04</div>
+                        <p class="text-slate-700 font-semibold leading-relaxed" data-i18n="pain_4">
+                            Tu ne sais pas comment utiliser ChatGPT efficacement pour obtenir des résultats précis.
+                        </p>
+                    </div>
+                    <!-- Pain 5 -->
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-gc-teal transition shadow-sm md:col-span-2 lg:col-span-2">
+                        <div class="w-11 h-11 rounded-xl bg-red-50 text-red-600 flex items-center justify-center mb-4 font-bold text-lg">05</div>
+                        <p class="text-slate-700 font-semibold leading-relaxed" data-i18n="pain_5">
+                            Tu veux améliorer tes méthodes de travail et ta productivité au quotidien, que ce soit pour tes études, ton emploi ou ton entreprise.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Punchline Conclusion Box -->
+                <div class="mt-12 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-gc-navy to-gc-blue text-white text-center shadow-xl border border-gc-teal/30">
+                    <p class="font-display font-extrabold text-lg sm:text-2xl text-gc-yellow" data-i18n="sec2_conclusion">
+                        « Le problème n'est pas le manque d'opportunités. C'est parfois le manque de méthode pour les exploiter. »
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 3 — NOTRE SOLUTION
+        ====================================================================== -->
+        <section class="py-16 sm:py-24 bg-slate-900 text-white relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-5 space-y-5">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-gc-green/20 border border-gc-green/40 text-gc-lime text-xs font-extrabold uppercase tracking-wider" data-i18n="sec3_tag">LA MÉTHODE GOCONNECT</span>
+                        <h2 class="font-display font-black text-2xl sm:text-4xl leading-tight" data-i18n="sec3_title">
+                            GOCONNECT IA ACADÉMIE T'AIDE À PASSER DE LA CURIOSITÉ À LA PRATIQUE.
+                        </h2>
+                        <p class="text-slate-300 leading-relaxed" data-i18n="sec3_desc">
+                            Pas de théorie complexe inutile : une immersion concrète de 4 heures à Jacmel pour comprendre les outils d'intelligence artificielle les plus puissants et les appliquer directement à tes objectifs.
+                        </p>
+                        <div class="pt-2">
+                            <a href="#inscription" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gc-teal hover:bg-cyan-400 text-gc-navy font-extrabold text-sm transition">
+                                <span data-i18n="sec3_cta">Réserver ma place maintenant</span>
+                                <span>→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="glass-card p-5 rounded-2xl flex items-start gap-3.5">
+                            <span class="w-7 h-7 rounded-lg bg-gc-green/20 text-gc-lime flex items-center justify-center flex-shrink-0 font-bold">✓</span>
+                            <span class="text-sm sm:text-base font-medium text-slate-100" data-i18n="sol_1">Comprendre les bases de l'intelligence artificielle.</span>
+                        </div>
+                        <div class="glass-card p-5 rounded-2xl flex items-start gap-3.5">
+                            <span class="w-7 h-7 rounded-lg bg-gc-green/20 text-gc-lime flex items-center justify-center flex-shrink-0 font-bold">✓</span>
+                            <span class="text-sm sm:text-base font-medium text-slate-100" data-i18n="sol_2">Utiliser ChatGPT dans des situations concrètes.</span>
+                        </div>
+                        <div class="glass-card p-5 rounded-2xl flex items-start gap-3.5">
+                            <span class="w-7 h-7 rounded-lg bg-gc-green/20 text-gc-lime flex items-center justify-center flex-shrink-0 font-bold">✓</span>
+                            <span class="text-sm sm:text-base font-medium text-slate-100" data-i18n="sol_3">Découvrir Google Gemini et ses capacités de recherche et production.</span>
+                        </div>
+                        <div class="glass-card p-5 rounded-2xl flex items-start gap-3.5">
+                            <span class="w-7 h-7 rounded-lg bg-gc-green/20 text-gc-lime flex items-center justify-center flex-shrink-0 font-bold">✓</span>
+                            <span class="text-sm sm:text-base font-medium text-slate-100" data-i18n="sol_4">Apprendre à rédiger de meilleurs prompts (instructions).</span>
+                        </div>
+                        <div class="glass-card p-5 rounded-2xl flex items-start gap-3.5">
+                            <span class="w-7 h-7 rounded-lg bg-gc-green/20 text-gc-lime flex items-center justify-center flex-shrink-0 font-bold">✓</span>
+                            <span class="text-sm sm:text-base font-medium text-slate-100" data-i18n="sol_5">Utiliser l'IA pour créer du contenu professionnel plus rapidement.</span>
+                        </div>
+                        <div class="glass-card p-5 rounded-2xl flex items-start gap-3.5">
+                            <span class="w-7 h-7 rounded-lg bg-gc-green/20 text-gc-lime flex items-center justify-center flex-shrink-0 font-bold">✓</span>
+                            <span class="text-sm sm:text-base font-medium text-slate-100" data-i18n="sol_6">Explorer des applications de l'IA en marketing et en entrepreneuriat.</span>
+                        </div>
+                        <div class="glass-card p-5 rounded-2xl flex items-start gap-3.5 sm:col-span-2 border-gc-teal/40">
+                            <span class="w-7 h-7 rounded-lg bg-gc-teal/20 text-gc-teal flex items-center justify-center flex-shrink-0 font-bold">✓</span>
+                            <span class="text-sm sm:text-base font-medium text-white" data-i18n="sol_7">Comprendre les liens entre compétences numériques, création de valeur et cashflow.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 4 — CE QUE TU VAS APPRENDRE (9 MODULES PÉDAGOGIQUES)
+        ====================================================================== -->
+        <section id="programme" class="py-16 sm:py-24 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-14">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-teal-50 text-gc-teal text-xs font-extrabold uppercase tracking-wider mb-3" data-i18n="sec4_tag">PROGRAMME COMPLET</span>
+                    <h2 class="font-display font-black text-2xl sm:text-4xl text-gc-navy" data-i18n="sec4_title">
+                        CE QUE TU VAS APPRENDRE DURANT LA FORMATION
+                    </h2>
+                    <p class="text-slate-600 mt-3" data-i18n="sec4_subtitle">
+                        9 modules structurés étape par étape pour maîtriser les outils et comprendre leur application économique.
+                    </p>
+                </div>
+
+                <!-- 9 Pedagogical Module Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="modules-grid">
+                    <!-- Module 1 -->
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-3 py-1 rounded-lg bg-blue-50 text-gc-blue text-xs font-extrabold">MODULE 01</span>
+                                <span class="text-2xl">🧠</span>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-gc-navy mb-2" data-i18n="mod1_t">Introduction à l'intelligence artificielle</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="mod1_d">Comprendre simplement comment fonctionne l'IA moderne, ce qu'elle peut faire aujourd'hui et comment l'intégrer dans son quotidien.</p>
+                        </div>
+                    </div>
+
+                    <!-- Module 2 -->
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-3 py-1 rounded-lg bg-emerald-50 text-emerald-700 text-xs font-extrabold">MODULE 02</span>
+                                <span class="text-2xl">💬</span>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-gc-navy mb-2" data-i18n="mod2_t">Découverte et utilisation de ChatGPT</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="mod2_d">Prise en main complète de ChatGPT pour rédiger, analyser, planifier, traduire et résoudre des problèmes concrets.</p>
+                        </div>
+                    </div>
+
+                    <!-- Module 3 -->
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-3 py-1 rounded-lg bg-cyan-50 text-cyan-700 text-xs font-extrabold">MODULE 03</span>
+                                <span class="text-2xl">✨</span>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-gc-navy mb-2" data-i18n="mod3_t">Découverte et utilisation de Google Gemini</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="mod3_d">Explorer l'assistant IA de Google pour la recherche d'informations, la synthèse de documents et la productivité connectée.</p>
+                        </div>
+                    </div>
+
+                    <!-- Module 4 -->
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-3 py-1 rounded-lg bg-blue-50 text-gc-blue text-xs font-extrabold">MODULE 04</span>
+                                <span class="text-2xl">🎯</span>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-gc-navy mb-2" data-i18n="mod4_t">Prompt Engineering : savoir communiquer avec l'IA</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="mod4_d">Apprendre la structure d'une bonne commande (prompt) afin d'obtenir des réponses précises, pertinentes et exploitables.</p>
+                        </div>
+                    </div>
+
+                    <!-- Module 5 -->
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-3 py-1 rounded-lg bg-emerald-50 text-emerald-700 text-xs font-extrabold">MODULE 05</span>
+                                <span class="text-2xl">✍️</span>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-gc-navy mb-2" data-i18n="mod5_t">Création de contenu assistée par IA</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="mod5_d">Générer des idées de publications, des scripts vidéo, des articles, des présentations et des supports visuels efficaces.</p>
+                        </div>
+                    </div>
+
+                    <!-- Module 6 -->
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-3 py-1 rounded-lg bg-cyan-50 text-cyan-700 text-xs font-extrabold">MODULE 06</span>
+                                <span class="text-2xl">⚡</span>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-gc-navy mb-2" data-i18n="mod6_t">Productivité et automatisation</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="mod6_d">Optimiser son organisation personnelle et professionnelle pour accomplir en quelques minutes des tâches qui prenaient des heures.</p>
+                        </div>
+                    </div>
+
+                    <!-- Module 7 -->
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-3 py-1 rounded-lg bg-blue-50 text-gc-blue text-xs font-extrabold">MODULE 07</span>
+                                <span class="text-2xl">📣</span>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-gc-navy mb-2" data-i18n="mod7_t">Applications de l'IA dans le marketing digital</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="mod7_d">Utiliser l'IA pour mieux comprendre son audience, rédiger des offres claires et animer sa présence sur les réseaux sociaux.</p>
+                        </div>
+                    </div>
+
+                    <!-- Module 8 -->
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-3 py-1 rounded-lg bg-emerald-50 text-emerald-700 text-xs font-extrabold">MODULE 08</span>
+                                <span class="text-2xl">🚀</span>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-gc-navy mb-2" data-i18n="mod8_t">IA, entrepreneuriat et opportunités de création de valeur</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="mod8_d">Identifier comment proposer des services numériques utiles et développer des projets innovants grâce aux compétences IA.</p>
+                        </div>
+                    </div>
+
+                    <!-- Module 9 -->
+                    <div class="bg-gradient-to-br from-gc-navy to-gc-blue text-white rounded-2xl p-6 shadow-md flex flex-col justify-between border border-gc-teal/40">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-3 py-1 rounded-lg bg-gc-yellow text-gc-navy text-xs font-extrabold">MODULE 09</span>
+                                <span class="text-2xl">📈</span>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-gc-yellow mb-2" data-i18n="mod9_t">Introduction au concept de Cashflow et projet entrepreneurial</h3>
+                            <p class="text-sm text-slate-200 leading-relaxed" data-i18n="mod9_d">Comprendre les mécanismes de gestion des flux financiers (cashflow) et comment structurer sainement une activité génératrice de valeur.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 5 & 6 — POURQUOI GOCONNECT + À QUI S'ADRESSE LA FORMATION
+        ====================================================================== -->
+        <section class="py-16 sm:py-24 bg-white border-y border-slate-200/70">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+                
+                <!-- SECTION 5: POURQUOI CHOISIR GOCONNECT IA ACADÉMIE ? -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                    <div class="lg:col-span-5">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-blue-50 text-gc-blue text-xs font-extrabold uppercase tracking-wider mb-3" data-i18n="sec5_tag">NOTRE APPROCHE</span>
+                        <h2 class="font-display font-black text-2xl sm:text-3xl text-gc-navy leading-tight" data-i18n="sec5_title">
+                            POURQUOI CHOISIR GOCONNECT IA ACADÉMIE ?
+                        </h2>
+                        <p class="text-slate-600 mt-3 leading-relaxed" data-i18n="sec5_desc">
+                            Une pédagogie claire, pensée pour la réalité des apprenants et entrepreneurs en Haïti et dans la diaspora.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3">
+                            <span class="text-gc-teal font-black text-lg">01.</span>
+                            <p class="font-semibold text-gc-navy text-sm sm:text-base" data-i18n="why_1">Une approche accessible aux débutants, expliquée avec des mots simples.</p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3">
+                            <span class="text-gc-green font-black text-lg">02.</span>
+                            <p class="font-semibold text-gc-navy text-sm sm:text-base" data-i18n="why_2">Une formation orientée vers la pratique avec démonstrations en direct.</p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3">
+                            <span class="text-gc-teal font-black text-lg">03.</span>
+                            <p class="font-semibold text-gc-navy text-sm sm:text-base" data-i18n="why_3">Des outils numériques actuels (ChatGPT et Google Gemini).</p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3">
+                            <span class="text-gc-green font-black text-lg">04.</span>
+                            <p class="font-semibold text-gc-navy text-sm sm:text-base" data-i18n="why_4">Des exemples concrets adaptés au contexte haïtien.</p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-3 sm:col-span-2">
+                            <span class="text-gc-blue font-black text-lg">05.</span>
+                            <p class="font-semibold text-gc-navy text-sm sm:text-base" data-i18n="why_5">Une approche qui relie technologie, développement de compétences et entrepreneuriat.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SECTION 6: À QUI S'ADRESSE LA FORMATION ? -->
+                <div class="bg-slate-900 rounded-3xl p-8 sm:p-12 text-white">
+                    <div class="text-center max-w-2xl mx-auto mb-10">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-gc-teal/20 text-gc-teal text-xs font-extrabold uppercase tracking-wider mb-3" data-i18n="sec6_tag">PROFILS CONCERNÉS</span>
+                        <h2 class="font-display font-black text-2xl sm:text-3xl" data-i18n="sec6_title">À QUI S'ADRESSE CETTE FORMATION ?</h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                        <div class="glass-card p-6 rounded-2xl text-center">
+                            <div class="w-12 h-12 mx-auto rounded-2xl bg-gc-teal/20 text-gc-teal flex items-center justify-center text-2xl mb-4">🎓</div>
+                            <h3 class="font-display font-bold text-base text-white" data-i18n="prof_1">Étudiants et jeunes diplômés</h3>
+                        </div>
+                        <div class="glass-card p-6 rounded-2xl text-center">
+                            <div class="w-12 h-12 mx-auto rounded-2xl bg-gc-green/20 text-gc-lime flex items-center justify-center text-2xl mb-4">🏪</div>
+                            <h3 class="font-display font-bold text-base text-white" data-i18n="prof_2">Entrepreneurs et commerçants</h3>
+                        </div>
+                        <div class="glass-card p-6 rounded-2xl text-center">
+                            <div class="w-12 h-12 mx-auto rounded-2xl bg-gc-teal/20 text-gc-teal flex items-center justify-center text-2xl mb-4">💼</div>
+                            <h3 class="font-display font-bold text-base text-white" data-i18n="prof_3">Professionnels et travailleurs indépendants</h3>
+                        </div>
+                        <div class="glass-card p-6 rounded-2xl text-center">
+                            <div class="w-12 h-12 mx-auto rounded-2xl bg-gc-yellow/20 text-gc-yellow flex items-center justify-center text-2xl mb-4">🌱</div>
+                            <h3 class="font-display font-bold text-base text-white" data-i18n="prof_4">Débutants qui souhaitent découvrir l'IA</h3>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 text-center">
+                        <p class="inline-block px-5 py-3 rounded-2xl bg-white/10 text-gc-lime font-semibold text-sm sm:text-base" data-i18n="sec6_msg">
+                            « Tu n'as pas besoin d'être informaticien pour commencer. La formation est conçue pour te guider progressivement. »
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 7 & 8 — CARTE D'INFORMATIONS OFFICIELLE + COMMENT S'INSCRIRE
+        ====================================================================== -->
+        <section id="infos" class="py-16 sm:py-24 bg-slate-50">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- SECTION 7: CENTRAL INFORMATION CARD -->
+                <div class="max-w-3xl mx-auto rounded-3xl bg-gradient-to-br from-gc-navy via-gc-blue to-gc-navy text-white p-8 sm:p-10 shadow-2xl border-2 border-gc-teal relative overflow-hidden">
+                    <div class="text-center space-y-3 mb-8">
+                        <span class="inline-block px-4 py-1 rounded-full bg-gc-yellow text-gc-navy text-xs font-black uppercase tracking-widest" data-i18n="sec7_badge">SESSION OFFICIELLE</span>
+                        <h2 class="font-display font-black text-2xl sm:text-4xl tracking-tight">FORMATION IA + CASHFLOW</h2>
+                        <p class="text-gc-teal font-semibold text-sm sm:text-base">GOCONNECT IA ACADÉMIE — JACMEL</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-white/5 rounded-2xl p-6 border border-white/10">
+                        <div class="flex items-center gap-3">
+                            <span class="text-2xl">📅</span>
+                            <div>
+                                <p class="text-xs text-slate-300 uppercase" data-i18n="meta_date_lbl">Date</p>
+                                <p class="font-bold text-white" data-i18n="sec7_date">Dimanche 27 décembre 2026</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="text-2xl">⏰</span>
+                            <div>
+                                <p class="text-xs text-slate-300 uppercase" data-i18n="meta_time_lbl">Heure</p>
+                                <p class="font-bold text-white">10h AM – 2h PM</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="text-2xl">📍</span>
+                            <div>
+                                <p class="text-xs text-slate-300 uppercase" data-i18n="meta_loc_lbl">Lieu</p>
+                                <p class="font-bold text-white">Lycée Pinchinat, Jacmel, Haïti</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="text-2xl">🛠️</span>
+                            <div>
+                                <p class="text-xs text-slate-300 uppercase" data-i18n="sec7_tools_lbl">Outils présentés</p>
+                                <p class="font-bold text-gc-teal">ChatGPT et Google Gemini</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-6">
+                        <div class="text-center sm:text-left">
+                            <p class="text-xs uppercase tracking-wider text-slate-300" data-i18n="sec7_fee_lbl">Frais de participation</p>
+                            <p class="font-display font-black text-3xl sm:text-4xl text-gc-yellow">1500 GDES</p>
+                            <p class="text-xs text-slate-300" data-i18n="sec7_fee_note">Tarif unique transparent, sans frais cachés</p>
+                        </div>
+                        <a href="#inscription" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-2xl bg-gc-yellow hover:bg-gc-yellowHover text-gc-navy font-display font-black text-base transition shadow-lg">
+                            <span data-i18n="sec7_cta">RÉSERVER MA PLACE</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- SECTION 8: COMMENT S'INSCRIRE ? (3 ÉTAPES) -->
+                <div class="mt-20">
+                    <div class="text-center max-w-2xl mx-auto mb-12">
+                        <h2 class="font-display font-black text-2xl sm:text-3xl text-gc-navy" data-i18n="sec8_title">COMMENT S'INSCRIRE EN 3 ÉTAPES ?</h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="bg-white p-7 rounded-2xl border border-slate-200 shadow-sm relative">
+                            <span class="inline-block px-3 py-1 rounded-lg bg-gc-navy text-gc-yellow text-xs font-black mb-4" data-i18n="step1_badge">ÉTAPE 1</span>
+                            <h3 class="font-display font-bold text-lg text-gc-navy mb-2" data-i18n="step1_t">REMPLIR LE FORMULAIRE</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="step1_d">Le participant fournit ses informations personnelles ci-dessous et confirme son intérêt pour la session.</p>
+                        </div>
+                        <div class="bg-white p-7 rounded-2xl border border-slate-200 shadow-sm relative">
+                            <span class="inline-block px-3 py-1 rounded-lg bg-gc-teal text-gc-navy text-xs font-black mb-4" data-i18n="step2_badge">ÉTAPE 2</span>
+                            <h3 class="font-display font-bold text-lg text-gc-navy mb-2" data-i18n="step2_t">RECEVOIR LES INFORMATIONS</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="step2_d">L'équipe GOCONNECT contacte le participant (via WhatsApp ou e-mail) pour lui communiquer les modalités de confirmation et de paiement.</p>
+                        </div>
+                        <div class="bg-white p-7 rounded-2xl border border-slate-200 shadow-sm relative">
+                            <span class="inline-block px-3 py-1 rounded-lg bg-gc-green text-white text-xs font-black mb-4" data-i18n="step3_badge">ÉTAPE 3</span>
+                            <h3 class="font-display font-bold text-lg text-gc-navy mb-2" data-i18n="step3_t">CONFIRMER SON INSCRIPTION</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="step3_d">Après vérification du règlement par l'administration, le participant reçoit sa confirmation officielle.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 9 — FORMULAIRE D'INSCRIPTION + AUTOMATISATION WHATSAPP
+        ====================================================================== -->
+        <section id="inscription" class="py-16 sm:py-24 bg-white border-t border-slate-200">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-10">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-gc-yellow/30 text-gc-navy text-xs font-extrabold uppercase tracking-wider mb-3" data-i18n="sec9_tag">INSCRIPTION EN LIGNE</span>
+                    <h2 class="font-display font-black text-2xl sm:text-4xl text-gc-navy" data-i18n="sec9_title">DEMANDE D'INSCRIPTION À LA FORMATION</h2>
+                    <p class="text-slate-600 mt-2 text-sm sm:text-base" data-i18n="sec9_sub">Remplis ce formulaire pour enregistrer ta demande. Notre équipe te contactera rapidement.</p>
+                </div>
+
+                <!-- Form Container -->
+                <div id="form-wrapper" class="bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-xl">
+                    <form id="registration-form" novalidate class="space-y-5">
+                        <!-- Anti-bot Honeypot Field (Hidden from real users) -->
+                        <div class="hidden" aria-hidden="true">
+                            <label for="website_url">Ne pas remplir ce champ</label>
+                            <input type="text" id="website_url" name="website_url" tabindex="-1" autocomplete="off">
+                        </div>
+
+                        <!-- Cohort / Session Selection (Scalable for future sessions) -->
+                        <div>
+                            <label for="session_select" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="lbl_session">Session choisie *</label>
+                            <select id="session_select" name="session_select" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-800 font-medium focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                                <!-- Populated dynamically from active sessions -->
+                            </select>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <!-- Nom complet -->
+                            <div>
+                                <label for="full_name" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="lbl_name">Nom complet *</label>
+                                <input type="text" id="full_name" name="full_name" required placeholder="Ex: Jean-Baptiste Pierre" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                            </div>
+
+                            <!-- Adresse e-mail -->
+                            <div>
+                                <label for="email" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="lbl_email">Adresse e-mail *</label>
+                                <input type="email" id="email" name="email" required placeholder="exemple@email.com" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <!-- Numéro WhatsApp -->
+                            <div>
+                                <label for="whatsapp" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="lbl_whatsapp">Numéro WhatsApp *</label>
+                                <input type="tel" id="whatsapp" name="whatsapp" required placeholder="+509 4902 5520" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                            </div>
+
+                            <!-- Ville de résidence -->
+                            <div>
+                                <label for="city" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="lbl_city">Ville de résidence *</label>
+                                <input type="text" id="city" name="city" required placeholder="Ex: Jacmel, Port-au-Prince..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <!-- Tranche d'âge -->
+                            <div>
+                                <label for="age_range" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="lbl_age">Tranche d'âge *</label>
+                                <select id="age_range" name="age_range" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                                    <option value="" data-i18n="opt_select">-- Sélectionner --</option>
+                                    <option value="18-24 ans">18 – 24 ans</option>
+                                    <option value="25-34 ans">25 – 34 ans</option>
+                                    <option value="35-44 ans">35 – 44 ans</option>
+                                    <option value="45 ans et plus">45 ans et plus</option>
+                                </select>
+                            </div>
+
+                            <!-- Profession ou activité -->
+                            <div>
+                                <label for="profession" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="lbl_prof">Profession ou activité *</label>
+                                <input type="text" id="profession" name="profession" required placeholder="Ex: Étudiant, Commerçant, Enseignant..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                            </div>
+                        </div>
+
+                        <!-- Niveau de connaissance en IA -->
+                        <div>
+                            <label for="ai_level" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="lbl_level">Niveau de connaissance en intelligence artificielle *</label>
+                            <select id="ai_level" name="ai_level" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                                <option value="" data-i18n="opt_select">-- Choisir ton niveau --</option>
+                                <option value="Débutant" data-i18n="lvl_beg">Débutant (Je découvre l'IA)</option>
+                                <option value="Intermédiaire" data-i18n="lvl_int">Intermédiaire (J'ai déjà testé ChatGPT/Gemini)</option>
+                                <option value="Avancé" data-i18n="lvl_adv">Avancé (J'utilise l'IA régulièrement)</option>
+                            </select>
+                        </div>
+
+                        <!-- Objectif principal -->
+                        <div>
+                            <label for="goal" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="lbl_goal">Quel est ton principal objectif en participant à cette formation ? *</label>
+                            <textarea id="goal" name="goal" rows="3" required placeholder="Explique brièvement ce que tu souhaites accomplir grâce à cette formation..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal"></textarea>
+                        </div>
+
+                        <!-- Consent Checkbox -->
+                        <div class="flex items-start gap-3 pt-1">
+                            <input type="checkbox" id="consent" name="consent" required class="mt-1 w-5 h-5 rounded border-slate-300 text-gc-teal focus:ring-gc-teal cursor-pointer">
+                            <label for="consent" class="text-xs sm:text-sm text-slate-600 leading-relaxed cursor-pointer" data-i18n="lbl_consent">
+                                J'accepte que GOCONNECT IA ACADÉMIE utilise mes informations pour traiter mon inscription et me contacter au sujet de cette formation.
+                            </label>
+                        </div>
+
+                        <!-- Inline Validation Error Box -->
+                        <div id="form-error-box" class="hidden p-4 rounded-xl bg-red-50 border border-red-200 text-red-700 text-sm font-semibold"></div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-gc-yellow hover:bg-gc-yellowHover text-gc-navy font-display font-black text-base tracking-wide transition shadow-lg cursor-pointer">
+                            <span data-i18n="btn_submit">ENVOYER MON INSCRIPTION</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Post-Submission Confirmation Card (Hidden until valid submission) -->
+                <div id="confirmation-card" class="hidden bg-gradient-to-br from-gc-navy to-gc-blue text-white rounded-3xl p-8 sm:p-10 shadow-2xl border-2 border-gc-green text-center space-y-6">
+                    <div class="w-16 h-16 mx-auto rounded-full bg-gc-green/20 border-2 border-gc-lime text-gc-lime flex items-center justify-center text-3xl font-bold">
+                        ✓
+                    </div>
+                    <div class="space-y-2">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-amber-400/20 text-amber-300 text-xs font-extrabold uppercase tracking-wider" data-i18n="conf_status">
+                            STATUT : DEMANDE REÇUE (EN ATTENTE DE VALIDATION)
+                        </span>
+                        <h3 class="font-display font-black text-2xl sm:text-3xl" data-i18n="conf_title">Demande enregistrée avec succès !</h3>
+                    </div>
+
+                    <div class="bg-white/10 rounded-2xl p-4 max-w-md mx-auto border border-white/15">
+                        <p class="text-xs text-slate-300 uppercase" data-i18n="conf_ref_lbl">Numéro de référence unique</p>
+                        <p id="conf-ref-number" class="font-display font-black text-2xl text-gc-yellow tracking-wider mt-1">GC-2026-0000</p>
+                    </div>
+
+                    <p class="text-slate-200 max-w-xl mx-auto leading-relaxed" data-i18n="conf_message">
+                        Merci pour ton intérêt envers GOCONNECT IA ACADÉMIE ! Ta demande d'inscription a bien été reçue. Notre équipe te contactera pour les prochaines étapes.
+                    </p>
+
+                    <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a id="whatsapp-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-display font-extrabold text-sm sm:text-base shadow-lg transition">
+                            <span>💬</span>
+                            <span data-i18n="conf_wa_btn">Finaliser le suivi sur WhatsApp</span>
+                        </a>
+                        <button type="button" onclick="resetFormView()" class="w-full sm:w-auto px-6 py-4 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm transition">
+                            <span data-i18n="conf_new_btn">Nouvelle inscription</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 10 — TÉMOIGNAGES ET PREUVES SOCIALES
+             (Strictement masquée tant qu'aucun témoignage authentique n'est ajouté)
+        ====================================================================== -->
+        <section id="temoignages-section" class="hidden py-16 sm:py-24 bg-slate-50 border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <h2 class="font-display font-black text-2xl sm:text-3xl text-gc-navy">RETOURS D'EXPÉRIENCE DES PARTICIPANTS</h2>
+                </div>
+                <div id="temoignages-container" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Uniquement alimenté par du contenu authentique vérifié -->
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 11 — QUESTIONS FRÉQUENTES (FAQ ACCORDION)
+        ====================================================================== -->
+        <section id="faq" class="py-16 sm:py-24 bg-slate-50 border-t border-slate-200">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-blue-50 text-gc-blue text-xs font-extrabold uppercase tracking-wider mb-3">FAQ</span>
+                    <h2 class="font-display font-black text-2xl sm:text-4xl text-gc-navy" data-i18n="sec11_title">QUESTIONS FRÉQUENTES</h2>
+                </div>
+
+                <div class="space-y-4" id="faq-list">
+                    <!-- FAQ 1 -->
+                    <details class="group bg-white rounded-2xl border border-slate-200 p-5 shadow-sm" open>
+                        <summary class="flex items-center justify-between font-display font-bold text-gc-navy cursor-pointer list-none">
+                            <span data-i18n="faq1_q">1. Faut-il avoir des connaissances en informatique ?</span>
+                            <span class="text-gc-teal font-black text-xl group-open:rotate-45 transition-transform">+</span>
+                        </summary>
+                        <p class="mt-3 text-sm text-slate-600 leading-relaxed" data-i18n="faq1_a">
+                            Non. La formation est conçue pour accompagner les débutants étape par étape, avec un langage simple et pratique.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 2 -->
+                    <details class="group bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+                        <summary class="flex items-center justify-between font-display font-bold text-gc-navy cursor-pointer list-none">
+                            <span data-i18n="faq2_q">2. Dois-je posséder un ordinateur ?</span>
+                            <span class="text-gc-teal font-black text-xl group-open:rotate-45 transition-transform">+</span>
+                        </summary>
+                        <p class="mt-3 text-sm text-slate-600 leading-relaxed" data-i18n="faq2_a">
+                            Les équipements recommandés pour les exercices pratiques (smartphone connecté ou ordinateur portable) te seront précisés directement par l'équipe organisatrice lors de la confirmation de ton inscription.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 3 -->
+                    <details class="group bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+                        <summary class="flex items-center justify-between font-display font-bold text-gc-navy cursor-pointer list-none">
+                            <span data-i18n="faq3_q">3. Quels outils seront présentés ?</span>
+                            <span class="text-gc-teal font-black text-xl group-open:rotate-45 transition-transform">+</span>
+                        </summary>
+                        <p class="mt-3 text-sm text-slate-600 leading-relaxed" data-i18n="faq3_a">
+                            La formation porte principalement sur l'utilisation pratique de <strong>ChatGPT</strong> et de <strong>Google Gemini</strong>.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 4 -->
+                    <details class="group bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+                        <summary class="flex items-center justify-between font-display font-bold text-gc-navy cursor-pointer list-none">
+                            <span data-i18n="faq4_q">4. Combien coûte la formation ?</span>
+                            <span class="text-gc-teal font-black text-xl group-open:rotate-45 transition-transform">+</span>
+                        </summary>
+                        <p class="mt-3 text-sm text-slate-600 leading-relaxed" data-i18n="faq4_a">
+                            La participation complète est de <strong>1500 GDES</strong>.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 5 -->
+                    <details class="group bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+                        <summary class="flex items-center justify-between font-display font-bold text-gc-navy cursor-pointer list-none">
+                            <span data-i18n="faq5_q">5. Où se déroule la formation ?</span>
+                            <span class="text-gc-teal font-black text-xl group-open:rotate-45 transition-transform">+</span>
+                        </summary>
+                        <p class="mt-3 text-sm text-slate-600 leading-relaxed" data-i18n="faq5_a">
+                            Au <strong>Lycée Pinchinat</strong>, à Jacmel.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 6 -->
+                    <details class="group bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+                        <summary class="flex items-center justify-between font-display font-bold text-gc-navy cursor-pointer list-none">
+                            <span data-i18n="faq6_q">6. Quand aura-t-elle lieu ?</span>
+                            <span class="text-gc-teal font-black text-xl group-open:rotate-45 transition-transform">+</span>
+                        </summary>
+                        <p class="mt-3 text-sm text-slate-600 leading-relaxed" data-i18n="faq6_a">
+                            Le <strong>Dimanche 27 décembre 2026</strong>, de <strong>10h AM à 2h PM</strong>.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 7 -->
+                    <details class="group bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+                        <summary class="flex items-center justify-between font-display font-bold text-gc-navy cursor-pointer list-none">
+                            <span data-i18n="faq7_q">7. Comment confirmer mon inscription ?</span>
+                            <span class="text-gc-teal font-black text-xl group-open:rotate-45 transition-transform">+</span>
+                        </summary>
+                        <p class="mt-3 text-sm text-slate-600 leading-relaxed" data-i18n="faq7_a">
+                            Remplis le formulaire d'inscription sur cette page. L'équipe GOCONNECT te contactera pour te communiquer les modalités de confirmation.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 8 -->
+                    <details class="group bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
+                        <summary class="flex items-center justify-between font-display font-bold text-gc-navy cursor-pointer list-none">
+                            <span data-i18n="faq8_q">8. Comment contacter l'équipe ?</span>
+                            <span class="text-gc-teal font-black text-xl group-open:rotate-45 transition-transform">+</span>
+                        </summary>
+                        <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+                            WhatsApp officiel : <a href="https://wa.me/50949025520" target="_blank" rel="noopener noreferrer" class="text-gc-blue font-bold underline">+509 4902 5520</a>.
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             SECTION 12 — APPEL FINAL À L'ACTION
+        ====================================================================== -->
+        <section class="hero-gradient py-16 sm:py-24 text-white text-center relative overflow-hidden">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 relative z-10">
+                <h2 class="font-display font-black text-2xl sm:text-4xl lg:text-5xl leading-tight" data-i18n="sec12_title">
+                    LE MEILLEUR MOMENT POUR APPRENDRE À UTILISER L'IA, C'EST MAINTENANT.
+                </h2>
+                <p class="text-base sm:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed" data-i18n="sec12_text">
+                    Les outils évoluent. Les opportunités aussi. Développe tes compétences, découvre de nouvelles méthodes de travail et prépare-toi à utiliser l'intelligence artificielle dans tes projets.
+                </p>
+
+                <!-- Recap Pill Bar -->
+                <div class="inline-flex flex-wrap items-center justify-center gap-3 sm:gap-5 px-5 py-3 rounded-2xl glass-card text-xs sm:text-sm font-bold text-gc-yellow">
+                    <span>📅 Dimanche 27 décembre 2026</span>
+                    <span>•</span>
+                    <span>⏰ 10h AM – 2h PM</span>
+                    <span>•</span>
+                    <span>📍 Lycée Pinchinat, Jacmel</span>
+                    <span>•</span>
+                    <span>💳 1500 GDES</span>
+                </div>
+
+                <div class="pt-4">
+                    <a href="#inscription" class="btn-cta-glow inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-gc-yellow hover:bg-gc-yellowHover text-gc-navy font-display font-black text-base sm:text-lg transition shadow-2xl">
+                        <span data-i18n="sec12_cta">JE M'INSCRIS MAINTENANT</span>
+                        <span>→</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================================================
+         FOOTER + DISCREET ADMIN PORTAL TRIGGER
+    ====================================================================== -->
+    <footer class="bg-[#030917] text-slate-400 py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="text-center md:text-left">
+                <p class="font-display font-black text-white text-lg">
+                    <span class="text-gc-teal">GOCON</span><span class="text-gc-lime">NECT</span> IA ACADÉMIE
+                </p>
+                <p class="text-xs text-slate-400 mt-1" data-i18n="footer_tagline">Apprendre, innover et entreprendre — Jacmel, Haïti</p>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-6 text-xs sm:text-sm">
+                <a href="https://wa.me/50949025520" target="_blank" rel="noopener noreferrer" class="text-gc-lime hover:underline font-semibold">
+                    WhatsApp : +509 4902 5520
+                </a>
+                <button type="button" onclick="openAdminModal()" class="text-slate-400 hover:text-white underline transition cursor-pointer">
+                    🔐 Espace Administration
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         FLOATING WHATSAPP BUTTON (PERSISTENT CONVERSION HELPER)
+    ====================================================================== -->
+    <a href="https://wa.me/50949025520?text=Bonjour%20GOCONNECT%20IA%20ACAD%C3%89MIE%2C%20je%20souhaite%20avoir%20des%20informations%20sur%20la%20formation%20IA%20%2B%20CASHFLOW%20du%2027%20d%C3%A9cembre%202026%20%C3%A0%20Jacmel." 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Contacter GOCONNECT IA ACADÉMIE sur WhatsApp"
+       class="fixed bottom-5 right-5 z-40 flex items-center gap-2.5 bg-[#25D366] hover:bg-[#1ebe5d] text-white px-4 py-3 rounded-full shadow-2xl font-bold text-sm transition transform hover:scale-105">
+        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        <span class="hidden sm:inline">WhatsApp</span>
+    </a>
+
+    <!-- =====================================================================
+         ADMINISTRATION DASHBOARD MODAL (PRIVATE SECURED WORKSPACE)
+    ====================================================================== -->
+    <div id="admin-modal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm overflow-y-auto p-4 sm:p-6">
+        <div class="max-w-6xl mx-auto bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden my-4">
+            
+            <!-- Admin Modal Header -->
+            <div class="bg-gc-navy text-white px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <span class="px-2.5 py-1 rounded-lg bg-gc-teal text-gc-navy font-black text-xs">ADMIN</span>
+                    <h3 class="font-display font-bold text-base sm:text-lg">GOCONNECT IA ACADÉMIE — Tableau de Bord</h3>
+                </div>
+                <button type="button" onclick="closeAdminModal()" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 flex items-center justify-center text-white font-bold cursor-pointer">✕</button>
+            </div>
+
+            <!-- Admin Login View: Supabase Auth -->
+            <div id="admin-login-view" class="p-8 sm:p-12 max-w-md mx-auto text-center space-y-5">
+                <div class="w-14 h-14 mx-auto rounded-2xl bg-blue-50 text-gc-blue flex items-center justify-center text-2xl">🔐</div>
+                <div>
+                    <h4 class="font-display font-black text-xl text-gc-navy">Accès sécurisé — Administrateur</h4>
+                    <p class="text-xs text-slate-500 mt-1">Connectez-vous avec le compte administrateur créé dans Supabase Auth.</p>
+                </div>
+                <form id="admin-login-form" class="space-y-4">
+                    <input type="email" id="admin-email" autocomplete="username" placeholder="Adresse e-mail administrateur" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-center focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                    <input type="password" id="admin-password" autocomplete="current-password" placeholder="Mot de passe" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-center focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                    <p id="admin-login-error" role="alert" class="hidden text-xs font-bold text-red-600">Identifiants invalides ou compte non autorisé.</p>
+                    <button type="submit" class="w-full py-3.5 rounded-xl bg-gc-navy hover:bg-gc-blue text-white font-bold text-sm transition cursor-pointer">Se connecter</button>
+                </form>
+            </div>
+
+            <!-- Admin Dashboard Content View -->
+            <div id="admin-dashboard-view" class="hidden p-6 sm:p-8 space-y-6">
+                
+                <div class="flex justify-end gap-2">
+                    <button type="button" onclick="loadAdminRegistrations()" class="px-3 py-2 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold">↻ Actualiser</button>
+                    <button type="button" onclick="adminSignOut()" class="px-3 py-2 rounded-lg bg-red-50 text-red-700 text-xs font-bold">Déconnexion</button>
+                </div>
+                <!-- Notification Banner for New Registrations -->
+                <div id="admin-notification-banner" class="hidden p-4 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-between">
+                    <div class="flex items-center gap-3 text-emerald-800 text-sm font-semibold">
+                        <span>🔔</span>
+                        <span id="admin-notification-text">Nouvelles demandes d'inscription en attente de traitement.</span>
+                    </div>
+                    <button type="button" onclick="this.parentElement.classList.add('hidden')" class="text-xs font-bold text-emerald-700 underline">Fermer</button>
+                </div>
+
+                <!-- KPI Counters -->
+                <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                        <p class="text-xs text-slate-500 font-bold">Total Inscriptions</p>
+                        <p id="stat-total" class="font-display font-black text-2xl text-gc-navy mt-1">0</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-blue-50 border border-blue-200">
+                        <p class="text-xs text-blue-700 font-bold">Nouvelles</p>
+                        <p id="stat-nouvelle" class="font-display font-black text-2xl text-blue-900 mt-1">0</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200">
+                        <p class="text-xs text-amber-700 font-bold">En attente paiement</p>
+                        <p id="stat-attente" class="font-display font-black text-2xl text-amber-900 mt-1">0</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200">
+                        <p class="text-xs text-emerald-700 font-bold">Confirmées</p>
+                        <p id="stat-confirmee" class="font-display font-black text-2xl text-emerald-900 mt-1">0</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-100 border border-slate-200 col-span-2 sm:col-span-1">
+                        <p class="text-xs text-slate-600 font-bold">Contactées / Annulées</p>
+                        <p id="stat-autres" class="font-display font-black text-2xl text-slate-800 mt-1">0</p>
+                    </div>
+                </div>
+
+                <!-- Filters & Actions Bar -->
+                <div class="flex flex-col lg:flex-row gap-3 justify-between items-stretch lg:items-center bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 flex-1">
+                        <input type="text" id="admin-search" oninput="renderAdminTable()" placeholder="Rechercher nom, réf, WhatsApp..." class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm">
+                        <select id="admin-filter-status" onchange="renderAdminTable()" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm">
+                            <option value="ALL">Tous les statuts</option>
+                            <option value="Nouvelle">Nouvelle</option>
+                            <option value="Contactée">Contactée</option>
+                            <option value="En attente de paiement">En attente de paiement</option>
+                            <option value="Confirmée">Confirmée</option>
+                            <option value="Annulée">Annulée</option>
+                        </select>
+                        <input type="text" id="admin-filter-city" oninput="renderAdminTable()" placeholder="Filtrer par ville..." class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm">
+                    </div>
+                    <div class="flex gap-2">
+                        <button type="button" onclick="exportParticipantsCSV()" class="px-4 py-2.5 rounded-xl bg-gc-green hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm transition cursor-pointer">
+                            📥 Exporter CSV
+                        </button>
+                        <button type="button" onclick="toggleSessionCreator()" class="px-4 py-2.5 rounded-xl bg-gc-blue hover:bg-gc-navy text-white font-bold text-xs sm:text-sm transition cursor-pointer">
+                            + Nouvelle Session
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Scalable Session / Cohort Creator Drawer -->
+                <div id="session-creator-box" class="hidden p-5 rounded-2xl bg-blue-50/70 border border-blue-200 space-y-4">
+                    <h4 class="font-display font-bold text-sm text-gc-navy">Ajouter une nouvelle formation ou cohorte</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-4 gap-3">
+                        <input type="text" id="new-sess-title" placeholder="Titre (ex: IA + Cashflow #2)" class="px-3 py-2 rounded-xl bg-white border border-slate-300 text-sm">
+                        <input type="text" id="new-sess-date" placeholder="Date (ex: 24 Janvier 2027)" class="px-3 py-2 rounded-xl bg-white border border-slate-300 text-sm">
+                        <input type="text" id="new-sess-loc" placeholder="Lieu (ex: Port-au-Prince)" class="px-3 py-2 rounded-xl bg-white border border-slate-300 text-sm">
+                        <button type="button" onclick="addNewSession()" class="px-4 py-2 rounded-xl bg-gc-navy text-white font-bold text-sm cursor-pointer">Ajouter</button>
+                    </div>
+                </div>
+
+                <!-- Participants Table -->
+                <div class="overflow-x-auto rounded-2xl border border-slate-200">
+                    <table class="w-full text-left border-collapse text-sm">
+                        <thead class="bg-slate-100 text-slate-700 text-xs uppercase">
+                            <tr>
+                                <th class="p-3.5">Réf & Date</th>
+                                <th class="p-3.5">Participant</th>
+                                <th class="p-3.5">Ville & Profil</th>
+                                <th class="p-3.5">Objectif & Note Admin</th>
+                                <th class="p-3.5">Statut</th>
+                                <th class="p-3.5">Action WhatsApp</th>
+                            </tr>
+                        </thead>
+                        <tbody id="admin-table-body" class="divide-y divide-slate-200 bg-white">
+                            <!-- Rows injected dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         APPLICATION JAVASCRIPT (BILINGUAL I18N, VALIDATION, WHATSAPP & ADMIN STATE)
+    ====================================================================== -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="./supabase-config.js"></script>
+    <script>
+        // -------------------------------------------------------------------
+        // 1. BILINGUAL DICTIONARY (FRANÇAIS & CRÉOLE HAÏTIEN)
+        // -------------------------------------------------------------------
+        const translations = {
+            fr: {
+                top_banner: "📍 SESSION PRÉSENTIELLE À JACMEL — DIMANCHE 27 DÉCEMBRE 2026 | LYCÉE PINCHINAT (10H AM – 2H PM) • PLACES LIMITÉES",
+                nav_why: "Pourquoi l'IA ?",
+                nav_program: "Programme (9 Modules)",
+                nav_infos: "Infos & Tarif",
+                nav_faq: "FAQ",
+                nav_cta: "S'INSCRIRE",
+                hero_badge: "FORMATION PRATIQUE : IA + CASHFLOW",
+                hero_city_tag: "Jacmel ap pran direksyon avèk IA !",
+                hero_title: "L'INTELLIGENCE ARTIFICIELLE N'EST PLUS LE FUTUR. <span class='text-transparent bg-clip-text bg-gradient-to-r from-gc-teal via-gc-lime to-gc-yellow'>C'EST TON AVANTAGE AUJOURD'HUI.</span>",
+                hero_subtitle: "Apprends à utiliser <strong>ChatGPT</strong> et <strong>Google Gemini</strong> pour gagner du temps, développer tes compétences numériques et découvrir comment l'intelligence artificielle peut soutenir tes projets professionnels et entrepreneuriaux.",
+                meta_date_lbl: "Date",
+                meta_date_val: "Dim. 27 Déc. 2026",
+                meta_time_lbl: "Heure",
+                meta_loc_lbl: "Lieu",
+                meta_price_lbl: "Participation",
+                hero_cta_primary: "JE M'INSCRIS À LA FORMATION",
+                hero_cta_secondary: "DÉCOUVRIR LE PROGRAMME",
+                hero_card_title: "Outils maîtrisés en atelier",
+                sec2_tag: "CONSTAT ACTUEL",
+                sec2_title: "TU VEUX AVANCER, MAIS TU NE SAIS PAS ENCORE COMMENT UTILISER L'IA ?",
+                pain_1: "Tu entends parler de l'intelligence artificielle sans savoir par où commencer.",
+                pain_2: "Tu perds du temps dans les tâches répétitives au lieu de te concentrer sur l'essentiel.",
+                pain_3: "Tu souhaites développer une activité numérique solide et moderne.",
+                pain_4: "Tu ne sais pas comment utiliser ChatGPT efficacement pour obtenir des résultats précis.",
+                pain_5: "Tu veux améliorer tes méthodes de travail et ta productivité au quotidien, que ce soit pour tes études, ton emploi ou ton entreprise.",
+                sec2_conclusion: "« Le problème n'est pas le manque d'opportunités. C'est parfois le manque de méthode pour les exploiter. »",
+                sec3_tag: "LA MÉTHODE GOCONNECT",
+                sec3_title: "GOCONNECT IA ACADÉMIE T'AIDE À PASSER DE LA CURIOSITÉ À LA PRATIQUE.",
+                sec3_desc: "Pas de théorie complexe inutile : une immersion concrète de 4 heures à Jacmel pour comprendre les outils d'intelligence artificielle les plus puissants et les appliquer directement à tes objectifs.",
+                sec3_cta: "Réserver ma place maintenant",
+                sol_1: "Comprendre les bases de l'intelligence artificielle.",
+                sol_2: "Utiliser ChatGPT dans des situations concrètes.",
+                sol_3: "Découvrir Google Gemini et ses capacités de recherche et production.",
+                sol_4: "Apprendre à rédiger de meilleurs prompts (instructions).",
+                sol_5: "Utiliser l'IA pour créer du contenu professionnel plus rapidement.",
+                sol_6: "Explorer des applications de l'IA en marketing et en entrepreneuriat.",
+                sol_7: "Comprendre les liens entre compétences numériques, création de valeur et cashflow.",
+                sec4_tag: "PROGRAMME COMPLET",
+                sec4_title: "CE QUE TU VAS APPRENDRE DURANT LA FORMATION",
+                sec4_subtitle: "9 modules structurés étape par étape pour maîtriser les outils et comprendre leur application économique.",
+                mod1_t: "Introduction à l'intelligence artificielle",
+                mod1_d: "Comprendre simplement comment fonctionne l'IA moderne, ce qu'elle peut faire aujourd'hui et comment l'intégrer dans son quotidien.",
+                mod2_t: "Découverte et utilisation de ChatGPT",
+                mod2_d: "Prise en main complète de ChatGPT pour rédiger, analyser, planifier, traduire et résoudre des problèmes concrets.",
+                mod3_t: "Découverte et utilisation de Google Gemini",
+                mod3_d: "Explorer l'assistant IA de Google pour la recherche d'informations, la synthèse de documents et la productivité connectée.",
+                mod4_t: "Prompt Engineering : savoir communiquer avec l'IA",
+                mod4_d: "Apprendre la structure d'une bonne commande (prompt) afin d'obtenir des réponses précises, pertinentes et exploitables.",
+                mod5_t: "Création de contenu assistée par IA",
+                mod5_d: "Générer des idées de publications, des scripts vidéo, des articles, des présentations et des supports visuels efficaces.",
+                mod6_t: "Productivité et automatisation",
+                mod6_d: "Optimiser son organisation personnelle et professionnelle pour accomplir en quelques minutes des tâches qui prenaient des heures.",
+                mod7_t: "Applications de l'IA dans le marketing digital",
+                mod7_d: "Utiliser l'IA pour mieux comprendre son audience, rédiger des offres claires et animer sa présence sur les réseaux sociaux.",
+                mod8_t: "IA, entrepreneuriat et opportunités de création de valeur",
+                mod8_d: "Identifier comment proposer des services numériques utiles et développer des projets innovants grâce aux compétences IA.",
+                mod9_t: "Introduction au concept de Cashflow et projet entrepreneurial",
+                mod9_d: "Comprendre les mécanismes de gestion des flux financiers (cashflow) et comment structurer sainement une activité génératrice de valeur.",
+                sec5_tag: "NOTRE APPROCHE",
+                sec5_title: "POURQUOI CHOISIR GOCONNECT IA ACADÉMIE ?",
+                sec5_desc: "Une pédagogie claire, pensée pour la réalité des apprenants et entrepreneurs en Haïti et dans la diaspora.",
+                why_1: "Une approche accessible aux débutants, expliquée avec des mots simples.",
+                why_2: "Une formation orientée vers la pratique avec démonstrations en direct.",
+                why_3: "Des outils numériques actuels (ChatGPT et Google Gemini).",
+                why_4: "Des exemples concrets adaptés au contexte haïtien.",
+                why_5: "Une approche qui relie technologie, développement de compétences et entrepreneuriat.",
+                sec6_tag: "PROFILS CONCERNÉS",
+                sec6_title: "À QUI S'ADRESSE CETTE FORMATION ?",
+                prof_1: "Étudiants et jeunes diplômés",
+                prof_2: "Entrepreneurs et commerçants",
+                prof_3: "Professionnels et travailleurs indépendants",
+                prof_4: "Débutants qui souhaitent découvrir l'IA",
+                sec6_msg: "« Tu n'as pas besoin d'être informaticien pour commencer. La formation est conçue pour te guider progressivement. »",
+                sec7_badge: "SESSION OFFICIELLE",
+                sec7_date: "Dimanche 27 décembre 2026",
+                sec7_tools_lbl: "Outils présentés",
+                sec7_fee_lbl: "Frais de participation",
+                sec7_fee_note: "Tarif unique transparent, sans frais cachés",
+                sec7_cta: "RÉSERVER MA PLACE",
+                sec8_title: "COMMENT S'INSCRIRE EN 3 ÉTAPES ?",
+                step1_badge: "ÉTAPE 1",
+                step1_t: "REMPLIR LE FORMULAIRE",
+                step1_d: "Le participant fournit ses informations personnelles ci-dessous et confirme son intérêt pour la session.",
+                step2_badge: "ÉTAPE 2",
+                step2_t: "RECEVOIR LES INFORMATIONS",
+                step2_d: "L'équipe GOCONNECT contacte le participant (via WhatsApp ou e-mail) pour lui communiquer les modalités de confirmation et de paiement.",
+                step3_badge: "ÉTAPE 3",
+                step3_t: "CONFIRMER SON INSCRIPTION",
+                step3_d: "Après vérification du règlement par l'administration, le participant reçoit sa confirmation officielle.",
+                sec9_tag: "INSCRIPTION EN LIGNE",
+                sec9_title: "DEMANDE D'INSCRIPTION À LA FORMATION",
+                sec9_sub: "Remplis ce formulaire pour enregistrer ta demande. Notre équipe te contactera rapidement.",
+                lbl_session: "Session choisie *",
+                lbl_name: "Nom complet *",
+                lbl_email: "Adresse e-mail *",
+                lbl_whatsapp: "Numéro WhatsApp *",
+                lbl_city: "Ville de résidence *",
+                lbl_age: "Tranche d'âge *",
+                opt_select: "-- Sélectionner --",
+                lbl_prof: "Profession ou activité *",
+                lbl_level: "Niveau de connaissance en intelligence artificielle *",
+                lvl_beg: "Débutant (Je découvre l'IA)",
+                lvl_int: "Intermédiaire (J'ai déjà testé ChatGPT/Gemini)",
+                lvl_adv: "Avancé (J'utilise l'IA régulièrement)",
+                lbl_goal: "Quel est ton principal objectif en participant à cette formation ? *",
+                lbl_consent: "J'accepte que GOCONNECT IA ACADÉMIE utilise mes informations pour traiter mon inscription et me contacter au sujet de cette formation.",
+                btn_submit: "ENVOYER MON INSCRIPTION",
+                conf_status: "STATUT : DEMANDE REÇUE (EN ATTENTE DE VALIDATION)",
+                conf_title: "Demande enregistrée avec succès !",
+                conf_ref_lbl: "Numéro de référence unique",
+                conf_message: "Merci pour ton intérêt envers GOCONNECT IA ACADÉMIE ! Ta demande d'inscription a bien été reçue. Notre équipe te contactera pour les prochaines étapes.",
+                conf_wa_btn: "Finaliser le suivi sur WhatsApp",
+                conf_new_btn: "Nouvelle inscription",
+                sec11_title: "QUESTIONS FRÉQUENTES",
+                faq1_q: "1. Faut-il avoir des connaissances en informatique ?",
+                faq1_a: "Non. La formation est conçue pour accompagner les débutants étape par étape, avec un langage simple et pratique.",
+                faq2_q: "2. Dois-je posséder un ordinateur ?",
+                faq2_a: "Les équipements recommandés pour les exercices pratiques (smartphone connecté ou ordinateur portable) te seront précisés directement par l'équipe organisatrice lors de la confirmation de ton inscription.",
+                faq3_q: "3. Quels outils seront présentés ?",
+                faq3_a: "La formation porte principalement sur l'utilisation pratique de <strong>ChatGPT</strong> et de <strong>Google Gemini</strong>.",
+                faq4_q: "4. Combien coûte la formation ?",
+                faq4_a: "La participation complète est de <strong>1500 GDES</strong>.",
+                faq5_q: "5. Où se déroule la formation ?",
+                faq5_a: "Au <strong>Lycée Pinchinat</strong>, à Jacmel.",
+                faq6_q: "6. Quand aura-t-elle lieu ?",
+                faq6_a: "Le <strong>Dimanche 27 décembre 2026</strong>, de <strong>10h AM à 2h PM</strong>.",
+                faq7_q: "7. Comment confirmer mon inscription ?",
+                faq7_a: "Remplis le formulaire d'inscription sur cette page. L'équipe GOCONNECT te contactera pour te communiquer les modalités de confirmation.",
+                faq8_q: "8. Comment contacter l'équipe ?",
+                sec12_title: "LE MEILLEUR MOMENT POUR APPRENDRE À UTILISER L'IA, C'EST MAINTENANT.",
+                sec12_text: "Les outils évoluent. Les opportunités aussi. Développe tes compétences, découvre de nouvelles méthodes de travail et prépare-toi à utiliser l'intelligence artificielle dans tes projets.",
+                sec12_cta: "JE M'INSCRIS MAINTENANT",
+                footer_tagline: "Apprendre, innover et entreprendre — Jacmel, Haïti"
+            },
+            ht: {
+                top_banner: "📍 SESYON AN PREZANSYÈL NAN JAKMÈL — DIMANCH 27 DESANM 2026 | LYCÉE PINCHINAT (10H AM – 2H PM) • PLAS LIMITE",
+                nav_why: "Poukisa IA ?",
+                nav_program: "Pwogram (9 Modil)",
+                nav_infos: "Enfòmasyon & Pri",
+                nav_faq: "Kesyon",
+                nav_cta: "ENSKRI KOUNYE A",
+                hero_badge: "FÒMASYON PRATIK : IA + CASHFLOW",
+                hero_city_tag: "Jacmel ap pran direksyon avèk IA !",
+                hero_title: "ENTÈLIJANS ATIFISYÈL PA SÈLMAN LAVNI ANKÒ. <span class='text-transparent bg-clip-text bg-gradient-to-r from-gc-teal via-gc-lime to-gc-yellow'>SE AVANTAJ OU JODIA.</span>",
+                hero_subtitle: "Aprann kijan pou w itilize <strong>ChatGPT</strong> ak <strong>Google Gemini</strong> pou w ekonomize tan, devlope konpetans dijital ou epi dekouvri kijan entèlijans atifisyèl kapab soutni pwojè pwofesyonèl ak biznis ou.",
+                meta_date_lbl: "Dat",
+                meta_date_val: "Dim. 27 Des. 2026",
+                meta_time_lbl: "Lè",
+                meta_loc_lbl: "Kote",
+                meta_price_lbl: "Patisipasyon",
+                hero_cta_primary: "MWEN AP ENSKRI NAN FÒMASYON AN",
+                hero_cta_secondary: "DEKOUVRI PWOGRAM NAN",
+                hero_card_title: "Zouti w ap metrize nan atelye a",
+                sec2_tag: "KONSTA JODIA",
+                sec2_title: "OU VLE AVANSE, MEN OU POKO KONNEN KIJAN POU W ITILIZE IA ?",
+                pain_1: "Ou tande pale de entèlijans atifisyèl san w pa konnen ki kote pou w kòmanse.",
+                pain_2: "Ou pèdi anpil tan nan travay ki toujou ap repete olye w konsantre sou sa ki pi enpòtan.",
+                pain_3: "Ou swete devlope yon aktivite dijital ki solid ak modèn.",
+                pain_4: "Ou pa konnen kijan pou w itilize ChatGPT byen pou w jwenn bon rezilta.",
+                pain_5: "Ou vle amelyore metòd travay ou ak pwodiktivite w chak jou, kit se pou etid ou, travay ou oswa biznis ou.",
+                sec2_conclusion: "« Pwoblèm nan se pa mank opòtinite. Pafwa se mank metòd pou pwofite yo. »",
+                sec3_tag: "METÒD GOCONNECT LA",
+                sec3_title: "GOCONNECT IA ACADÉMIE EDE W PASE DE KIRYOZITE A PRATIK.",
+                sec3_desc: "Pa gen teyori konplike initil : se 4 èdtan pratik dirèk nan Jakmèl pou w konprann zouti entèlijans atifisyèl ki pi pisan yo epi aplike yo touswit nan objektif ou.",
+                sec3_cta: "Rezève plas mwen kounye a",
+                sol_1: "Konprann baz entèlijans atifisyèl (IA).",
+                sol_2: "Itilize ChatGPT nan sitiyasyon konkrè chak jou.",
+                sol_3: "Dekouvri Google Gemini ak kapasite l pou rechèch ak pwodiksyon.",
+                sol_4: "Aprann ekri pi bon prompt (kòmand) pou IA.",
+                sol_5: "Itilize IA pou kreye kontni pwofesyonèl pi rapid.",
+                sol_6: "Eksplore aplikasyon IA nan maketing dijital ak antreprenarya.",
+                sol_7: "Konprann lyen ki genyen ant konpetans dijital, kreyasyon valè ak cashflow.",
+                sec4_tag: "PWOGRAM KONPLÈ",
+                sec4_title: "SA W AP APRANN PANDAN FÒMASYON AN",
+                sec4_subtitle: "9 modil ki estriktire etap pa etap pou w metrize zouti yo epi konprann kijan pou w aplike yo.",
+                mod1_t: "Entwodiksyon nan entèlijans atifisyèl",
+                mod1_d: "Konprann senpman kijan IA modèn fonksyone, sa li kapab fè jodia ak kijan pou w entegre l nan lavi w.",
+                mod2_t: "Dekouvèt ak itilizasyon ChatGPT",
+                mod2_d: "Aprann sèvi ak ChatGPT pou ekri, analize, planifye, tradui ak rezoud pwoblèm konkrè.",
+                mod3_t: "Dekouvèt ak itilizasyon Google Gemini",
+                mod3_d: "Eksplore asistan IA Google la pou fè rechèch, rezime dokiman ak ogmante pwodiktivite w.",
+                mod4_t: "Prompt Engineering : konnen kijan pou w pale ak IA",
+                mod4_d: "Aprann estrikti yon bon kòmand (prompt) pou w ka jwenn repons ki presi epi ki itil toutbon.",
+                mod5_t: "Kreyasyon kontni ak asistans IA",
+                mod5_d: "Jenere ide piblikasyon, eskrip videyo, atik, prezantasyon ak sipò vizyèl ki efikas.",
+                mod6_t: "Pwodiktivite ak otomatizasyon",
+                mod6_d: "Amelyore òganizasyon pèsonèl ak pwofesyonèl ou pou w fè nan kèk minit travay ki te konn pran plizyè èdtan.",
+                mod7_t: "Aplikasyon IA nan maketing dijital",
+                mod7_d: "Itilize IA pou w pi byen konprann kliyan w yo, ekri òf ki klè epi anime paj ou sou rezo sosyal yo.",
+                mod8_t: "IA, antreprenarya ak opòtinite kreyasyon valè",
+                mod8_d: "Idantifye kijan pou w pwopoze sèvis dijital ki itil epi devlope pwojè inovan gras ak konpetans IA.",
+                mod9_t: "Entwodiksyon nan konsèp Cashflow ak pwojè antreprenarya",
+                mod9_d: "Konprann mekanis jesyon lajan k ap antre ak soti (cashflow) ak kijan pou w estriktire yon aktivite ki kreye valè.",
+                sec5_tag: "APWÒCH NOU",
+                sec5_title: "POUKISA CHWAZI GOCONNECT IA ACADÉMIE ?",
+                sec5_desc: "Yon pedagoji ki klè, ki fèt pou reyalite etidyan ak antreprenè ann Ayiti ak nan dyaspora a.",
+                why_1: "Yon apwòch ki aksesib pou debutan, esplike ak mo ki senp.",
+                why_2: "Yon fòmasyon ki chita sou pratik ak demonstrasyon an dirèk.",
+                why_3: "Zouti dijital aktyèl (ChatGPT ak Google Gemini).",
+                why_4: "Egzanp konkrè ki adapte ak reyalite peyi Ayiti.",
+                why_5: "Yon apwòch ki konekte teknoloji, devlopman konpetans ak antreprenarya.",
+                sec6_tag: "POU KI MOUN SA YE",
+                sec6_title: "POU KI MOUN FÒMASYON SA A FÈT ?",
+                prof_1: "Etidyan ak jèn diplome",
+                prof_2: "Antreprenè ak komèsan",
+                prof_3: "Pwofesyonèl ak travayè endepandan",
+                prof_4: "Debutan ki vle dekouvri IA",
+                sec6_msg: "« Ou pa bezwen enfòmatisyen pou w kòmanse. Fòmasyon an fèt pou gide w etap pa etap. »",
+                sec7_badge: "SESYON OFISYÈL",
+                sec7_date: "Dimanch 27 desanm 2026",
+                sec7_tools_lbl: "Zouti n ap prezante",
+                sec7_fee_lbl: "Frè patisipasyon",
+                sec7_fee_note: "Pri inik ki klè, san frè kache",
+                sec7_cta: "REZÈVE PLAS MWEN",
+                sec8_title: "KIJAN POU W ENSKRI NAN 3 ETAP ?",
+                step1_badge: "ETAP 1",
+                step1_t: "RANPLI FÒMILÈ A",
+                step1_d: "Patisipan an bay enfòmasyon pèsonèl li anba a epi konfime enterè li pou sesyon an.",
+                step2_badge: "ETAP 2",
+                step2_t: "RESEVWA ENFÒMASYON YO",
+                step2_d: "Ekip GOCONNECT la kontakte patisipan an (sou WhatsApp oswa imèl) pou ba li modalite konfimasyon ak peman.",
+                step3_badge: "ETAP 3",
+                step3_t: "KONFIME ENSKRIPSYON AN",
+                step3_d: "Apre administrasyon an fin verifye peman an, patisipan an resevwa konfimasyon ofisyèl li.",
+                sec9_tag: "ENSKRIPSYON AN LIY",
+                sec9_title: "DEMANN ENSKRIPSYON NAN FÒMASYON AN",
+                sec9_sub: "Ranpli fòmilè sa a pou anrejistre demann ou. Ekip nou an ap kontakte w rapid.",
+                lbl_session: "Sesyon ou chwazi *",
+                lbl_name: "Non konplè *",
+                lbl_email: "Adrès imèl *",
+                lbl_whatsapp: "Nimewo WhatsApp *",
+                lbl_city: "Vil kote w abite *",
+                lbl_age: "Tranch laj *",
+                opt_select: "-- Chwazi --",
+                lbl_prof: "Pwofesyon oswa aktivite *",
+                lbl_level: "Nivo konesans ou nan entèlijans atifisyèl *",
+                lvl_beg: "Debutan (Mwen fèk ap dekouvri IA)",
+                lvl_int: "Entèmedyè (Mwen deja teste ChatGPT/Gemini)",
+                lvl_adv: "Avanse (Mwen itilize IA regilyèman)",
+                lbl_goal: "Ki prensipal objektif ou lè w ap patisipe nan fòmasyon sa a ? *",
+                lbl_consent: "Mwen aksepte pou GOCONNECT IA ACADÉMIE itilize enfòmasyon mwen yo pou trete enskripsyon mwen epi kontakte m sou fòmasyon sa a.",
+                btn_submit: "VOYE ENSKRIPSYON MWEN",
+                conf_status: "STATI : DEMANN RESEVWA (N AP TANN VALIDASYON)",
+                conf_title: "Demann ou an anrejistre avèk siksè !",
+                conf_ref_lbl: "Nimewo referans inik",
+                conf_message: "Mèsi pou enterè w anvè GOCONNECT IA ACADÉMIE ! Nou byen resevwa demann enskripsyon w lan. Ekip nou an ap kontakte w pou pwochen etap yo.",
+                conf_wa_btn: "Kontinye swivi a sou WhatsApp",
+                conf_new_btn: "Fè yon lòt enskripsyon",
+                sec11_title: "KESYON MOUN POZE SOUVAN",
+                faq1_q: "1. Èske fòk mwen gen konesans nan enfòmatik ?",
+                faq1_a: "Non. Fòmasyon an fèt pou akonpaye debutan yo etap pa etap, avèk yon langaj ki senp epi pratik.",
+                faq2_q: "2. Èske fòk mwen gen yon òdinatè ?",
+                faq2_a: "Ekip òganizatè a ap presize w ekipman ki rekòmande pou egzèsis pratik yo (telefòn entèlijan konekte oswa òdinatè pòtab) lè n ap konfime enskripsyon w lan.",
+                faq3_q: "3. Ki zouti n ap prezante ?",
+                faq3_a: "Fòmasyon an chita prensipalman sou itilizasyon pratik <strong>ChatGPT</strong> ak <strong>Google Gemini</strong>.",
+                faq4_q: "4. Konbyen fòmasyon an koute ?",
+                faq4_a: "Patisipasyon konplè a se <strong>1500 GDES</strong>.",
+                faq5_q: "5. Ki kote fòmasyon an ap fèt ?",
+                faq5_a: "Nan <strong>Lycée Pinchinat</strong>, nan Jakmèl.",
+                faq6_q: "6. Ki lè l ap fèt ?",
+                faq6_a: "<strong>Dimanch 27 desanm 2026</strong>, soti <strong>10h AM rive 2h PM</strong>.",
+                faq7_q: "7. Kijan pou m konfime enskripsyon mwen ?",
+                faq7_a: "Ranpli fòmilè enskripsyon an sou paj sa a. Ekip GOCONNECT la ap kontakte w pou ba w modalite konfimasyon yo.",
+                faq8_q: "8. Kijan pou m kontakte ekip la ?",
+                sec12_title: "PI BON MOMAN POU W APRANN ITILIZE IA, SE KOUNYE A.",
+                sec12_text: "Zouti yo ap evolye. Opòtinite yo tou. Devlope konpetans ou, dekouvri nouvo metòd travay epi prepare w pou w itilize entèlijans atifisyèl nan pwojè w yo.",
+                sec12_cta: "MWEN AP ENSKRI KOUNYE A",
+                footer_tagline: "Aprann, inove ak antreprann — Jakmèl, Ayiti"
+            }
+        };
+
+        let currentLang = 'fr';
+
+        function setLanguage(lang) {
+            currentLang = lang;
+            document.documentElement.lang = lang;
+
+            const btnFr = document.getElementById('btn-lang-fr');
+            const btnHt = document.getElementById('btn-lang-ht');
+            if (lang === 'fr') {
+                btnFr.className = "px-2.5 py-1 rounded-md text-xs font-bold bg-gc-teal text-gc-navy transition";
+                btnHt.className = "px-2.5 py-1 rounded-md text-xs font-bold text-white hover:text-gc-lime transition";
+            } else {
+                btnHt.className = "px-2.5 py-1 rounded-md text-xs font-bold bg-gc-teal text-gc-navy transition";
+                btnFr.className = "px-2.5 py-1 rounded-md text-xs font-bold text-white hover:text-gc-lime transition";
+            }
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    el.innerHTML = translations[lang][key];
+                }
+            });
+        }
+
+        // -------------------------------------------------------------------
+        // 2. SUPABASE DATA LAYER — persistent registrations and sessions
+        // -------------------------------------------------------------------
+        const OFFICIAL_WA_NUMBER = "50949025520";
+        const supabaseClient = window.supabase.createClient(
+            GOCONNECT_SUPABASE_URL,
+            GOCONNECT_SUPABASE_PUBLISHABLE_KEY
+        );
+        let sessionsList = [];
+        let registrationsDB = [];
+        let adminAuthenticated = false;
+
+        async function populateSessionDropdown() {
+            const select = document.getElementById('session_select');
+            select.innerHTML = '<option value="">Chargement des sessions…</option>';
+            const { data, error } = await supabaseClient
+                .from('training_sessions')
+                .select('id,title,event_date,start_time,end_time,venue,city,price_amount,currency')
+                .eq('is_active', true)
+                .order('event_date', { ascending: true });
+            if (error) {
+                select.innerHTML = '<option value="">Sessions indisponibles — réessayez plus tard</option>';
+                console.error('Supabase sessions:', error);
+                return;
+            }
+            sessionsList = data || [];
+            select.innerHTML = '';
+            sessionsList.forEach(session => {
+                const option = document.createElement('option');
+                option.value = session.id;
+                const date = new Date(`${session.event_date}T12:00:00`).toLocaleDateString('fr-FR');
+                option.textContent = `${session.title} — ${date} — ${session.venue}, ${session.city} — ${Number(session.price_amount).toLocaleString('fr-FR')} ${session.currency}`;
+                select.appendChild(option);
+            });
+            if (!sessionsList.length) select.innerHTML = '<option value="">Aucune session ouverte</option>';
+        }
+
+        function buildWhatsAppMessage(participantName, reference='') {
+            return `Bonjour ${participantName}, merci pour ton intérêt envers GOCONNECT IA ACADÉMIE.\nNous avons bien reçu ta demande d'inscription à la formation IA + CASHFLOW du 27 décembre 2026 à Jacmel.\nNotre équipe reste disponible pour t'accompagner dans les prochaines étapes.${reference ? `\nRéf : ${reference}` : ''}\nGOCONNECT IA ACADÉMIE — Apprendre, innover et entreprendre.`;
+        }
+
+        document.getElementById('registration-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const submitButton = this.querySelector('button[type="submit"]');
+            const errorBox = document.getElementById('form-error-box');
+            errorBox.classList.add('hidden');
+            errorBox.textContent = '';
+            if (submitButton.disabled) return;
+
+            const honeypot = document.getElementById('website_url').value;
+            if (honeypot.trim() !== '') return;
+
+            const sessionId = document.getElementById('session_select').value;
+            const fullName = document.getElementById('full_name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const whatsapp = document.getElementById('whatsapp').value.trim();
+            const city = document.getElementById('city').value.trim();
+            const ageRange = document.getElementById('age_range').value.trim();
+            const profession = document.getElementById('profession').value.trim();
+            const aiLevel = document.getElementById('ai_level').value.trim();
+            const goal = document.getElementById('goal').value.trim();
+            const consent = document.getElementById('consent').checked;
+
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            const phoneDigits = whatsapp.replace(/\D/g, '');
+            if (!sessionId) return showFormError(currentLang === 'fr' ? 'Aucune session disponible pour le moment.' : 'Pa gen sesyon ki disponib kounye a.');
+            if (!fullName || fullName.length < 3) return showFormError(currentLang === 'fr' ? 'Veuillez entrer votre nom complet.' : 'Tanpri antre non konplè ou.');
+            if (!emailRegex.test(email)) return showFormError(currentLang === 'fr' ? 'Veuillez entrer une adresse e-mail valide.' : 'Tanpri antre yon adrès imèl ki valid.');
+            if (phoneDigits.length < 8) return showFormError(currentLang === 'fr' ? 'Veuillez entrer un numéro WhatsApp valide (au moins 8 chiffres).' : 'Tanpri antre yon nimewo WhatsApp ki valid.');
+            if (!city || !ageRange || !profession || !aiLevel || !goal) return showFormError(currentLang === 'fr' ? 'Veuillez remplir tous les champs obligatoires.' : 'Tanpri ranpli tout chan obligatwa yo.');
+            if (!consent) return showFormError(currentLang === 'fr' ? 'Veuillez cocher la case de consentement pour envoyer votre demande.' : 'Tanpri koche kaz konsantman an pou voye demann ou an.');
+
+            submitButton.disabled = true;
+            const previousButtonText = submitButton.innerText;
+            submitButton.innerText = currentLang === 'fr' ? 'ENVOI EN COURS…' : 'AP VOYE…';
+            try {
+                const { data: reference, error } = await supabaseClient.rpc('submit_goconnect_registration', {
+                    p_session_id: sessionId,
+                    p_full_name: fullName,
+                    p_email: email,
+                    p_whatsapp: whatsapp,
+                    p_city: city,
+                    p_age_range: ageRange,
+                    p_profession: profession,
+                    p_ai_level: aiLevel,
+                    p_goal: goal,
+                    p_consent: consent,
+                    p_website_url: honeypot
+                });
+                if (error) throw error;
+                document.getElementById('conf-ref-number').textContent = reference;
+                const waText = encodeURIComponent(buildWhatsAppMessage(fullName, reference));
+                document.getElementById('whatsapp-direct-link').href = `https://wa.me/${OFFICIAL_WA_NUMBER}?text=${waText}`;
+                document.getElementById('form-wrapper').classList.add('hidden');
+                document.getElementById('confirmation-card').classList.remove('hidden');
+                if (adminAuthenticated) await loadAdminRegistrations();
+            } catch (error) {
+                console.error('Registration submission:', error);
+                showFormError(currentLang === 'fr'
+                    ? 'Impossible d’enregistrer votre demande pour le moment. Vérifiez votre connexion puis réessayez.'
+                    : 'Nou pa kapab anrejistre demann ou an kounye a. Verifye koneksyon ou epi eseye ankò.');
+            } finally {
+                submitButton.disabled = false;
+                submitButton.innerText = previousButtonText;
+            }
+        });
+
+        function showFormError(msg) {
+            const errorBox = document.getElementById('form-error-box');
+            errorBox.textContent = msg;
+            errorBox.classList.remove('hidden');
+        }
+
+        function resetFormView() {
+            document.getElementById('registration-form').reset();
+            document.getElementById('confirmation-card').classList.add('hidden');
+            document.getElementById('form-wrapper').classList.remove('hidden');
+            populateSessionDropdown();
+        }
+
+        // -------------------------------------------------------------------
+        // 3. SECURE ADMIN WORKSPACE — Supabase Auth + database RLS
+        // -------------------------------------------------------------------
+        async function isCurrentUserAdmin() {
+            const { data, error } = await supabaseClient.rpc('is_goconnect_admin');
+            if (error) {
+                console.error('Admin authorization:', error);
+                return false;
+            }
+            return data === true;
+        }
+
+        async function openAdminModal() {
+            document.getElementById('admin-modal').classList.remove('hidden');
+            const { data: { session } } = await supabaseClient.auth.getSession();
+            if (session && await isCurrentUserAdmin()) {
+                adminAuthenticated = true;
+                document.getElementById('admin-login-view').classList.add('hidden');
+                document.getElementById('admin-dashboard-view').classList.remove('hidden');
+                await loadAdminRegistrations();
+            } else {
+                adminAuthenticated = false;
+                document.getElementById('admin-login-view').classList.remove('hidden');
+                document.getElementById('admin-dashboard-view').classList.add('hidden');
+            }
+        }
+
+        function closeAdminModal() {
+            document.getElementById('admin-modal').classList.add('hidden');
+        }
+
+        document.getElementById('admin-login-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const errEl = document.getElementById('admin-login-error');
+            const email = document.getElementById('admin-email').value.trim();
+            const password = document.getElementById('admin-password').value;
+            errEl.classList.add('hidden');
+            const button = this.querySelector('button[type="submit"]');
+            button.disabled = true;
+            try {
+                const { error } = await supabaseClient.auth.signInWithPassword({ email, password });
+                if (error) throw error;
+                if (!(await isCurrentUserAdmin())) {
+                    await supabaseClient.auth.signOut();
+                    throw new Error('Ce compte ne possède pas le rôle administrateur.');
+                }
+                adminAuthenticated = true;
+                document.getElementById('admin-login-view').classList.add('hidden');
+                document.getElementById('admin-dashboard-view').classList.remove('hidden');
+                await loadAdminRegistrations();
+            } catch (error) {
+                console.error('Admin login:', error);
+                errEl.textContent = error.message || 'Identifiants invalides ou compte non autorisé.';
+                errEl.classList.remove('hidden');
+            } finally {
+                button.disabled = false;
+            }
+        });
+
+        async function adminSignOut() {
+            await supabaseClient.auth.signOut();
+            adminAuthenticated = false;
+            registrationsDB = [];
+            document.getElementById('admin-dashboard-view').classList.add('hidden');
+            document.getElementById('admin-login-view').classList.remove('hidden');
+            document.getElementById('admin-login-form').reset();
+        }
+
+        async function loadAdminRegistrations() {
+            if (!adminAuthenticated || !(await isCurrentUserAdmin())) {
+                adminAuthenticated = false;
+                document.getElementById('admin-dashboard-view').classList.add('hidden');
+                document.getElementById('admin-login-view').classList.remove('hidden');
+                return;
+            }
+            const { data, error } = await supabaseClient
+                .from('registrations')
+                .select('id,reference,created_at,full_name,email,whatsapp,city,age_range,profession,ai_level,goal,status,admin_note,training_sessions(title)')
+                .order('created_at', { ascending: false });
+            if (error) {
+                console.error('Load registrations:', error);
+                alert('Impossible de charger les inscriptions. Vérifiez les droits administrateur.');
+                return;
+            }
+            registrationsDB = (data || []).map(r => ({
+                id: r.id, ref: r.reference,
+                createdAt: new Date(r.created_at).toLocaleString('fr-FR'),
+                session: r.training_sessions?.title || '', fullName: r.full_name,
+                email: r.email, whatsapp: r.whatsapp, city: r.city,
+                ageRange: r.age_range, profession: r.profession, aiLevel: r.ai_level,
+                goal: r.goal, status: r.status, adminNote: r.admin_note || ''
+            }));
+            renderAdminTable();
+        }
+
+        function updateAdminNotification() {
+            const newCount = registrationsDB.filter(r => r.status === 'Nouvelle').length;
+            const banner = document.getElementById('admin-notification-banner');
+            document.getElementById('admin-notification-text').textContent = `${newCount} nouvelle(s) demande(s) d'inscription en attente de traitement.`;
+            banner.classList.toggle('hidden', newCount === 0);
+        }
+
+        function updateAdminStats() {
+            document.getElementById('stat-total').textContent = registrationsDB.length;
+            document.getElementById('stat-nouvelle').textContent = registrationsDB.filter(r => r.status === 'Nouvelle').length;
+            document.getElementById('stat-attente').textContent = registrationsDB.filter(r => r.status === 'En attente de paiement').length;
+            document.getElementById('stat-confirmee').textContent = registrationsDB.filter(r => r.status === 'Confirmée').length;
+            document.getElementById('stat-autres').textContent = registrationsDB.filter(r => r.status === 'Contactée' || r.status === 'Annulée').length;
+        }
+
+        function renderAdminTable() {
+            updateAdminStats();
+            updateAdminNotification();
+            const searchVal = document.getElementById('admin-search').value.toLowerCase().trim();
+            const statusVal = document.getElementById('admin-filter-status').value;
+            const cityVal = document.getElementById('admin-filter-city').value.toLowerCase().trim();
+            const filtered = registrationsDB.filter(item => {
+                const matchSearch = !searchVal || [item.fullName,item.ref,item.whatsapp,item.email].some(v => (v || '').toLowerCase().includes(searchVal));
+                return matchSearch && (statusVal === 'ALL' || item.status === statusVal) && (!cityVal || item.city.toLowerCase().includes(cityVal));
+            });
+            const tbody = document.getElementById('admin-table-body');
+            tbody.innerHTML = '';
+            if (!filtered.length) {
+                tbody.innerHTML = '<tr><td colspan="6" class="p-8 text-center text-slate-500">Aucune inscription trouvée pour le moment.</td></tr>';
+                return;
+            }
+            const statuses = ['Nouvelle', 'Contactée', 'En attente de paiement', 'Confirmée', 'Annulée'];
+            filtered.forEach(item => {
+                const tr = document.createElement('tr');
+                tr.className = 'hover:bg-slate-50 align-top';
+                const phone = item.whatsapp.replace(/\D/g, '');
+                const waUrl = `https://wa.me/${phone}?text=${encodeURIComponent(buildWhatsAppMessage(item.fullName,item.ref))}`;
+                const options = statuses.map(st => `<option value="${st}" ${item.status === st ? 'selected' : ''}>${st}</option>`).join('');
+                tr.innerHTML = `
+                    <td class="p-3.5 whitespace-nowrap"><span class="font-display font-black text-xs text-gc-navy block">${escapeHTML(item.ref)}</span><span class="text-[11px] text-slate-400">${escapeHTML(item.createdAt)}</span></td>
+                    <td class="p-3.5"><p class="font-bold text-gc-navy">${escapeHTML(item.fullName)}</p><p class="text-xs text-slate-500">${escapeHTML(item.email)}</p><p class="text-xs font-semibold text-emerald-700 mt-0.5">${escapeHTML(item.whatsapp)}</p></td>
+                    <td class="p-3.5"><p class="font-semibold text-slate-800">${escapeHTML(item.city)}</p><p class="text-xs text-slate-500">${escapeHTML(item.profession)} • ${escapeHTML(item.ageRange)}</p><span class="inline-block mt-1 px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-semibold">Niveau : ${escapeHTML(item.aiLevel)}</span></td>
+                    <td class="p-3.5 max-w-xs"><p class="text-xs text-slate-600 italic mb-2">"${escapeHTML(item.goal)}"</p><input type="text" value="${escapeHTML(item.adminNote)}" onchange="updateAdminNote('${item.ref}', this.value)" placeholder="Ajouter une note admin…" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs bg-slate-50 focus:bg-white"></td>
+                    <td class="p-3.5"><select onchange="updateParticipantStatus('${item.ref}', this.value)" class="px-2.5 py-1.5 rounded-xl text-xs font-bold border border-slate-200">${options}</select></td>
+                    <td class="p-3.5 whitespace-nowrap"><a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white text-xs font-bold transition">💬 Contacter</a></td>`;
+                tbody.appendChild(tr);
+            });
+        }
+
+        async function updateParticipantStatus(ref, newStatus) {
+            const record = registrationsDB.find(r => r.ref === ref);
+            if (!record) return;
+            const { error } = await supabaseClient.from('registrations').update({ status: newStatus }).eq('id', record.id);
+            if (error) { alert('La mise à jour du statut a échoué.'); console.error(error); return; }
+            record.status = newStatus;
+            renderAdminTable();
+        }
+
+        async function updateAdminNote(ref, note) {
+            const record = registrationsDB.find(r => r.ref === ref);
+            if (!record) return;
+            const { error } = await supabaseClient.from('registrations').update({ admin_note: note }).eq('id', record.id);
+            if (error) { alert('La sauvegarde de la note a échoué.'); console.error(error); return; }
+            record.adminNote = note;
+        }
+
+        function toggleSessionCreator() {
+            document.getElementById('session-creator-box').classList.toggle('hidden');
+        }
+
+        function addNewSession() {
+            alert('La création de nouvelles sessions sera activée dans la prochaine étape avec les champs date, heures, lieu et tarif obligatoires.');
+        }
+
+        async function exportParticipantsCSV() {
+            if (!adminAuthenticated) return;
+            if (!registrationsDB.length) await loadAdminRegistrations();
+            if (!registrationsDB.length) return;
+            const headers = ['Reference','Date_Inscription','Session','Nom_Complet','Email','WhatsApp','Ville','Tranche_Age','Profession','Niveau_IA','Objectif','Statut','Note_Admin'];
+            const rows = registrationsDB.map(r => [r.ref,r.createdAt,r.session,r.fullName,r.email,r.whatsapp,r.city,r.ageRange,r.profession,r.aiLevel,r.goal,r.status,r.adminNote]
+                .map(val => `"${String(val || '').replace(/"/g, '""')}"`).join(','));
+            const blob = new Blob(["\uFEFF" + [headers.join(','),...rows].join('\n')], {type:'text/csv;charset=utf-8;'});
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a'); a.href=url;
+            a.download = `GOCONNECT_Inscriptions_${new Date().toISOString().slice(0,10)}.csv`;
+            document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+        }
+
+        window.addEventListener('DOMContentLoaded', async () => {
+            if (!window.supabase || !window.GOCONNECT_SUPABASE_URL || !window.GOCONNECT_SUPABASE_PUBLISHABLE_KEY) {
+                showFormError('La configuration Supabase est manquante. Consultez supabase-config.js.');
+                return;
+            }
+            await populateSessionDropdown();
+            const { data: { session } } = await supabaseClient.auth.getSession();
+            if (session && await isCurrentUserAdmin()) adminAuthenticated = true;
+            supabaseClient.auth.onAuthStateChange((_event, sessionNow) => {
+                if (!sessionNow) {
+                    adminAuthenticated = false;
+                    registrationsDB = [];
+                }
+            });
+        });
+
+        function escapeHTML(str) {
+            return String(str || '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+        }
+
+        // Initialize on load
+        window.addEventListener('DOMContentLoaded', () => {
+            populateSessionDropdown();
+        });
+    </script>
+</body>
+</html>
