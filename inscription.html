@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Inscris-toi à une formation GOCONNECT IA ACADÉMIE.">
+    <title>Inscription | GOCONNECT IA ACADÉMIE</title>
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="apple-touch-icon" href="assets/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif']
+                    },
+                    colors: {
+                        gc: {
+                            navy: '#06142E',
+                            blue: '#0A2463',
+                            teal: '#00B4D8',
+                            green: '#10B981',
+                            lime: '#A3E635',
+                            yellow: '#FACC15',
+                            yellowHover: '#EAB308'
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-gc-teal selection:text-white">
+    <div class="bg-gc-yellow text-gc-navy py-2 px-4 text-center text-xs sm:text-sm font-bold tracking-wide shadow-sm">
+        <span data-i18n="banner">📍 SESSION PRÉSENTIELLE À JACMEL — DIMANCHE 27 DÉCEMBRE 2026 | LYCÉE PINCHINAT • PLACES LIMITÉES</span>
+    </div>
+
+    <header class="sticky top-0 z-40 bg-gc-navy/95 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+            <a href="./index.html" class="flex items-center" aria-label="GOCONNECT IA ACADÉMIE - Accueil">
+                <img src="assets/logo.png" alt="GOCONNECT IA ACADÉMIE" class="w-32 h-12 sm:w-40 sm:h-14 lg:w-48 lg:h-16 object-cover object-center drop-shadow-md">
+            </a>
+            <div class="flex items-center gap-2 sm:gap-4">
+                <div class="inline-flex rounded-lg bg-white/10 p-1 border border-white/15" role="group" aria-label="Sélecteur de langue">
+                    <button type="button" id="btn-lang-fr" onclick="setRegistrationLanguage('fr')" class="px-2.5 py-1 rounded-md text-xs font-bold bg-gc-teal text-gc-navy">FR</button>
+                    <button type="button" id="btn-lang-ht" onclick="setRegistrationLanguage('ht')" class="px-2.5 py-1 rounded-md text-xs font-bold text-white">KREYÒL</button>
+                </div>
+                <a href="./index.html" class="text-xs sm:text-sm font-bold text-white hover:text-gc-lime transition" data-i18n="home_link">← Accueil</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="py-12 sm:py-20">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-10">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-gc-yellow/30 text-gc-navy text-xs font-extrabold uppercase tracking-wider mb-3" data-i18n="tag">INSCRIPTION EN LIGNE</span>
+                    <h1 class="font-display font-black text-2xl sm:text-4xl text-gc-navy" data-i18n="title">DEMANDE D'INSCRIPTION À LA FORMATION</h1>
+                    <p class="text-slate-600 mt-2 text-sm sm:text-base" data-i18n="intro">Remplis ce formulaire pour enregistrer ta demande. Notre équipe te contactera rapidement.</p>
+                </div>
+
+                <div id="form-wrapper" class="bg-white rounded-3xl p-5 sm:p-10 border border-slate-200 shadow-xl">
+                    <form id="registration-form" class="space-y-5">
+                        <div class="hidden" aria-hidden="true">
+                            <label for="website_url">Ne pas remplir ce champ</label>
+                            <input type="text" id="website_url" name="website_url" tabindex="-1" autocomplete="off">
+                        </div>
+
+                        <div>
+                            <label for="session_select" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="session_label">Formation / session choisie *</label>
+                            <select id="session_select" name="session_select" required disabled class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-800 font-medium focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                                <option value="" data-i18n="session_loading">Chargement des sessions…</option>
+                            </select>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="first_name" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="first_name">Prénom *</label>
+                                <input type="text" id="first_name" name="first_name" required maxlength="80" autocomplete="given-name" data-i18n-placeholder="first_name_placeholder" placeholder="Ex. Marie" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                            </div>
+                            <div>
+                                <label for="last_name" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="last_name">Nom *</label>
+                                <input type="text" id="last_name" name="last_name" required maxlength="80" autocomplete="family-name" data-i18n-placeholder="last_name_placeholder" placeholder="Ex. Pierre" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="whatsapp" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="phone">Numéro de téléphone / WhatsApp *</label>
+                                <input type="tel" id="whatsapp" name="whatsapp" required maxlength="40" autocomplete="tel" placeholder="+509 4902 5520" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="email">Adresse e-mail *</label>
+                                <input type="email" id="email" name="email" required maxlength="254" autocomplete="email" placeholder="exemple@email.com" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="city" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="city">Ville de résidence *</label>
+                                <input type="text" id="city" name="city" required maxlength="120" placeholder="Ex. Jacmel, Port-au-Prince…" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                            </div>
+                            <div>
+                                <label for="age_range" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="age">Tranche d'âge *</label>
+                                <select id="age_range" name="age_range" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                                    <option value="" selected disabled data-i18n="select_option">-- Sélectionner --</option>
+                                    <option value="18-24 ans">18 – 24 ans</option>
+                                    <option value="25-34 ans">25 – 34 ans</option>
+                                    <option value="35-44 ans">35 – 44 ans</option>
+                                    <option value="45 ans et plus">45 ans et plus</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="profession" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="profession">Profession ou activité *</label>
+                            <input type="text" id="profession" name="profession" required maxlength="160" placeholder="Ex. Étudiant, commerçant, enseignant…" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                        </div>
+
+                        <div>
+                            <label for="ai_level" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="ai_level">Niveau de connaissance en intelligence artificielle *</label>
+                            <select id="ai_level" name="ai_level" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
+                                <option value="" selected disabled data-i18n="select_option">-- Sélectionner --</option>
+                                <option value="Débutant" data-i18n="beginner">Débutant (Je découvre l'IA)</option>
+                                <option value="Intermédiaire" data-i18n="intermediate">Intermédiaire (J'ai déjà testé ChatGPT/Gemini)</option>
+                                <option value="Avancé" data-i18n="advanced">Avancé (J'utilise l'IA régulièrement)</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="goal" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="goal">Quel est ton principal objectif en participant à cette formation ? *</label>
+                            <textarea id="goal" name="goal" rows="3" required minlength="5" maxlength="2000" data-i18n-placeholder="goal_placeholder" placeholder="Explique brièvement ce que tu souhaites accomplir…" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal"></textarea>
+                        </div>
+
+                        <section class="rounded-2xl border border-gc-teal/30 bg-cyan-50 p-5 sm:p-6" aria-labelledby="moncash-title">
+                            <h2 id="moncash-title" class="font-display font-extrabold text-lg text-gc-navy" data-i18n="moncash_title">Paiement par MonCash</h2>
+                            <p class="mt-2 text-sm text-slate-700"><span class="font-bold" data-i18n="moncash_number_label">Numéro MonCash :</span> <span id="moncash-number" class="font-extrabold tracking-wide">50949025520</span></p>
+                            <p class="mt-1 text-sm text-slate-700"><span class="font-bold" data-i18n="account_holder_label">Titulaire du compte :</span> Oderson Guerrier</p>
+                            <button type="button" onclick="copyMoncashNumber()" class="mt-4 inline-flex items-center gap-2 rounded-lg bg-gc-navy px-4 py-2.5 text-sm font-bold text-white hover:bg-gc-blue transition" data-i18n="copy_number">Copier le numéro</button>
+                            <p id="copy-status" class="mt-2 text-sm text-gc-navy" role="status" aria-live="polite"></p>
+                        </section>
+
+                        <fieldset>
+                            <legend class="block text-sm font-bold text-gc-navy mb-2" data-i18n="payment_question">Avez-vous déjà effectué le paiement ? *</legend>
+                            <div class="flex flex-col sm:flex-row gap-3">
+                                <label class="flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-3 cursor-pointer">
+                                    <input type="radio" name="payment_declared" value="true" required class="h-4 w-4 accent-cyan-600">
+                                    <span data-i18n="yes">Oui</span>
+                                </label>
+                                <label class="flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-3 cursor-pointer">
+                                    <input type="radio" name="payment_declared" value="false" required class="h-4 w-4 accent-cyan-600">
+                                    <span data-i18n="no">Non</span>
+                                </label>
+                            </div>
+                            <p class="mt-2 text-xs leading-relaxed text-slate-600" data-i18n="payment_disclaimer">Cette réponse est une déclaration du participant, pas une preuve de paiement. Aucun paiement n'est confirmé automatiquement.</p>
+                        </fieldset>
+
+                        <div class="flex items-start gap-3 pt-1">
+                            <input type="checkbox" id="consent" name="consent" required class="mt-1 h-5 w-5 rounded border-slate-300 text-gc-teal focus:ring-gc-teal cursor-pointer">
+                            <label for="consent" class="text-xs sm:text-sm text-slate-600 leading-relaxed cursor-pointer" data-i18n="consent">J'accepte que GOCONNECT IA ACADÉMIE utilise mes informations pour traiter mon inscription et me contacter au sujet de cette formation.</label>
+                        </div>
+
+                        <div id="form-error-box" class="hidden rounded-xl border border-red-200 bg-red-50 p-4 text-sm font-semibold text-red-700" role="alert"></div>
+                        <button type="submit" class="w-full rounded-2xl bg-gc-yellow px-6 py-4 font-display text-base font-black tracking-wide text-gc-navy shadow-lg transition hover:bg-gc-yellowHover disabled:cursor-wait disabled:opacity-60">
+                            <span id="submit-label" data-i18n="submit">ENVOYER MON INSCRIPTION</span>
+                        </button>
+                    </form>
+                </div>
+
+                <div id="confirmation-card" class="hidden rounded-3xl border-2 border-gc-green bg-gradient-to-br from-gc-navy to-gc-blue p-8 text-center text-white shadow-2xl sm:p-10">
+                    <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full border-2 border-gc-lime bg-gc-green/20 text-3xl font-bold text-gc-lime">✓</div>
+                    <h2 class="mt-5 font-display text-2xl font-black sm:text-3xl" data-i18n="confirmation_title">Demande enregistrée avec succès !</h2>
+                    <p class="mt-3 text-slate-200" data-i18n="confirmation_note">La demande a été reçue. La déclaration de paiement ne vaut pas confirmation; notre équipe vérifiera les informations avant toute confirmation officielle.</p>
+                    <p class="mt-5 text-xs uppercase text-slate-300" data-i18n="reference_label">Numéro de référence</p>
+                    <p id="conf-ref-number" class="mt-1 font-display text-2xl font-black tracking-wider text-gc-yellow"></p>
+                    <div class="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
+                        <a id="whatsapp-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-[#25D366] px-6 py-4 font-bold text-white transition hover:bg-[#20bd5a] sm:w-auto">💬 <span data-i18n="whatsapp_followup">Continuer sur WhatsApp</span></a>
+                        <button type="button" onclick="resetFormView()" class="w-full rounded-2xl bg-white/10 px-6 py-4 text-sm font-bold text-white hover:bg-white/20 sm:w-auto" data-i18n="new_registration">Nouvelle inscription</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-slate-200 bg-white py-6 text-center text-xs text-slate-500">
+        <a href="./index.html" class="font-semibold text-gc-blue hover:underline" data-i18n="home_link">← Accueil</a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="./supabase-config.js"></script>
+    <script>
+        const OFFICIAL_WA_NUMBER = '50949025520';
+        const MONCASH_NUMBER = OFFICIAL_WA_NUMBER;
+        const formTranslations = {
+            fr: {
+                banner: '📍 SESSION PRÉSENTIELLE À JACMEL — DIMANCHE 27 DÉCEMBRE 2026 | LYCÉE PINCHINAT • PLACES LIMITÉES',
+                home_link: '← Accueil',
+                tag: 'INSCRIPTION EN LIGNE',
+                title: "DEMANDE D'INSCRIPTION À LA FORMATION",
+                intro: 'Remplis ce formulaire pour enregistrer ta demande. Notre équipe te contactera rapidement.',
+                session_label: 'Formation / session choisie *',
+                session_loading: 'Chargement des sessions…',
+                session_unavailable: 'Sessions indisponibles — réessaie plus tard',
+                no_sessions: 'Aucune session ouverte',
+                first_name: 'Prénom *',
+                first_name_placeholder: 'Ex. Marie',
+                last_name: 'Nom *',
+                last_name_placeholder: 'Ex. Pierre',
+                phone: 'Numéro de téléphone / WhatsApp *',
+                email: 'Adresse e-mail *',
+                city: 'Ville de résidence *',
+                age: "Tranche d'âge *",
+                select_option: '-- Sélectionner --',
+                profession: 'Profession ou activité *',
+                ai_level: "Niveau de connaissance en intelligence artificielle *",
+                beginner: "Débutant (Je découvre l'IA)",
+                intermediate: "Intermédiaire (J'ai déjà testé ChatGPT/Gemini)",
+                advanced: "Avancé (J'utilise l'IA régulièrement)",
+                goal: 'Quel est ton principal objectif en participant à cette formation ? *',
+                goal_placeholder: 'Explique brièvement ce que tu souhaites accomplir…',
+                moncash_title: 'Paiement par MonCash',
+                moncash_number_label: 'Numéro MonCash :',
+                account_holder_label: 'Titulaire du compte :',
+                copy_number: 'Copier le numéro',
+                copied: 'Numéro MonCash copié.',
+                copy_error: 'Impossible de copier le numéro. Sélectionne-le et copie-le manuellement.',
+                payment_question: 'Avez-vous déjà effectué le paiement ? *',
+                yes: 'Oui',
+                no: 'Non',
+                payment_disclaimer: "Cette réponse est une déclaration du participant, pas une preuve de paiement. Aucun paiement n'est confirmé automatiquement.",
+                consent: "J'accepte que GOCONNECT IA ACADÉMIE utilise mes informations pour traiter mon inscription et me contacter au sujet de cette formation.",
+                submit: 'ENVOYER MON INSCRIPTION',
+                sending: 'ENVOI EN COURS…',
+                config_error: 'La configuration Supabase est manquante. Consulte supabase-config.js.',
+                session_error: 'Impossible de charger les sessions. Réessaie plus tard.',
+                no_session_error: 'Aucune session disponible pour le moment.',
+                name_error: 'Renseigne ton prénom et ton nom.',
+                email_error: 'Saisis une adresse e-mail valide.',
+                phone_error: 'Saisis un numéro de téléphone valide (au moins 8 chiffres).',
+                fields_error: "Renseigne tous les champs obligatoires et un objectif d'au moins 5 caractères.",
+                payment_error: 'Indique si tu as déjà effectué le paiement.',
+                consent_error: 'Coche la case de consentement pour envoyer ta demande.',
+                submit_error: "Impossible d'enregistrer ta demande. Vérifie ta connexion puis réessaie.",
+                confirmation_title: 'Demande enregistrée avec succès !',
+                confirmation_note: "La demande a été reçue. La déclaration de paiement ne vaut pas confirmation; notre équipe vérifiera les informations avant toute confirmation officielle.",
+                reference_label: 'Numéro de référence',
+                whatsapp_followup: 'Continuer sur WhatsApp',
+                new_registration: 'Nouvelle inscription'
+            },
+            ht: {
+                banner: '📍 FÒMASYON AN AP FÈT JAKMÈL — DIMANCH 27 DESANM 2026 | LYCÉE PINCHINAT • PLAS LIMITE',
+                home_link: '← Akèy',
+                tag: 'ENSKRIPSYON AN LIY',
+                title: 'DEMANN ENSKRIPSYON NAN FÒMASYON AN',
+                intro: 'Ranpli fòmilè sa a pou anrejistre demann ou. Ekip nou an ap kontakte w rapid.',
+                session_label: 'Fòmasyon / sesyon ou chwazi *',
+                session_loading: 'N ap chaje sesyon yo…',
+                session_unavailable: 'Nou pa ka chaje sesyon yo — eseye ankò pita',
+                no_sessions: 'Pa gen sesyon ki louvri',
+                first_name: 'Prenon *',
+                first_name_placeholder: 'Eg. Marie',
+                last_name: 'Siyati *',
+                last_name_placeholder: 'Eg. Pierre',
+                phone: 'Nimewo telefòn / WhatsApp *',
+                email: 'Adrès imèl *',
+                city: 'Vil kote w abite *',
+                age: 'Tranch laj *',
+                select_option: '-- Chwazi --',
+                profession: 'Pwofesyon oswa aktivite *',
+                ai_level: 'Nivo konesans ou nan entèlijans atifisyèl *',
+                beginner: 'Debutan (M ap dekouvri IA)',
+                intermediate: 'Entèmedyè (Mwen deja teste ChatGPT/Gemini)',
+                advanced: 'Avanse (Mwen itilize IA regilyèman)',
+                goal: 'Ki prensipal objektif ou lè w ap patisipe nan fòmasyon sa a ? *',
+                goal_placeholder: 'Eksplike rapidman sa ou ta renmen reyalize…',
+                moncash_title: 'Peman ak MonCash',
+                moncash_number_label: 'Nimewo MonCash :',
+                account_holder_label: 'Non mèt kont lan :',
+                copy_number: 'Kopye nimewo a',
+                copied: 'Nou kopye nimewo MonCash la.',
+                copy_error: 'Nou pa ka kopye nimewo a. Chwazi li epi kopye li alamen.',
+                payment_question: 'Èske ou deja fè peman an ? *',
+                yes: 'Wi',
+                no: 'Non',
+                payment_disclaimer: 'Repons sa a se deklarasyon patisipan an, se pa yon prèv peman. Pèsonn pap konfime peman otomatikman.',
+                consent: 'Mwen dakò pou GOCONNECT IA ACADÉMIE itilize enfòmasyon mwen yo pou trete enskripsyon mwen epi kontakte m sou fòmasyon sa a.',
+                submit: 'VOYE ENSKRIPSYON MWEN',
+                sending: 'N AP VOYE…',
+                config_error: 'Konfigirasyon Supabase la manke. Verifye supabase-config.js.',
+                session_error: 'Nou pa kapab chaje sesyon yo. Eseye ankò pita.',
+                no_session_error: 'Pa gen sesyon ki disponib kounye a.',
+                name_error: 'Antre prenon ak siyati ou.',
+                email_error: 'Antre yon adrès imèl ki valid.',
+                phone_error: 'Antre yon nimewo telefòn ki valid (omwen 8 chif).',
+                fields_error: 'Ranpli tout chan obligatwa yo epi ekri yon objektif ki gen omwen 5 karaktè.',
+                payment_error: 'Di si ou deja fè peman an.',
+                consent_error: 'Koche kaz konsantman an pou voye demann ou an.',
+                submit_error: 'Nou pa kapab anrejistre demann ou an. Verifye koneksyon an epi eseye ankò.',
+                confirmation_title: 'Demann ou an anrejistre avèk siksè !',
+                confirmation_note: 'Nou resevwa demann lan. Deklarasyon peman an pa vle di peman an konfime; ekip la ap verifye enfòmasyon yo anvan nenpòt konfimasyon ofisyèl.',
+                reference_label: 'Nimewo referans',
+                whatsapp_followup: 'Kontinye sou WhatsApp',
+                new_registration: 'Fè yon lòt enskripsyon'
+            }
+        };
+
+        let currentLanguage = 'fr';
+        let supabaseClient = null;
+        let sessionLoadState = 'loading';
+
+        function setRegistrationLanguage(language) {
+            currentLanguage = language;
+            document.documentElement.lang = language;
+            document.querySelectorAll('[data-i18n]').forEach(element => {
+                const translation = formTranslations[language][element.dataset.i18n];
+                if (translation) element.textContent = translation;
+            });
+            document.querySelectorAll('[data-i18n-placeholder]').forEach(element => {
+                const translation = formTranslations[language][element.dataset.i18nPlaceholder];
+                if (translation) element.placeholder = translation;
+            });
+            document.getElementById('btn-lang-fr').className = language === 'fr'
+                ? 'px-2.5 py-1 rounded-md text-xs font-bold bg-gc-teal text-gc-navy'
+                : 'px-2.5 py-1 rounded-md text-xs font-bold text-white';
+            document.getElementById('btn-lang-ht').className = language === 'ht'
+                ? 'px-2.5 py-1 rounded-md text-xs font-bold bg-gc-teal text-gc-navy'
+                : 'px-2.5 py-1 rounded-md text-xs font-bold text-white';
+            const sessionSelect = document.getElementById('session_select');
+            if (sessionSelect.disabled) {
+                const option = sessionSelect.options[0];
+                const statusKey = {
+                    loading: 'session_loading',
+                    error: 'session_unavailable',
+                    empty: 'no_sessions'
+                }[sessionLoadState];
+                if (option && statusKey) option.textContent = formTranslations[language][statusKey];
+            }
+            document.getElementById('submit-label').textContent = formTranslations[language].submit;
+        }
+
+        function showFormError(message) {
+            const errorBox = document.getElementById('form-error-box');
+            errorBox.textContent = message;
+            errorBox.classList.remove('hidden');
+        }
+
+        async function populateSessionDropdown() {
+            const select = document.getElementById('session_select');
+            const text = formTranslations[currentLanguage];
+            sessionLoadState = 'loading';
+            select.disabled = true;
+            select.innerHTML = `<option value="">${text.session_loading}</option>`;
+            const { data, error } = await supabaseClient
+                .from('training_sessions')
+                .select('id,title,event_date,start_time,end_time,venue,city,price_amount,currency')
+                .eq('is_active', true)
+                .order('event_date', { ascending: true });
+
+            if (error) {
+                console.error('Supabase sessions:', error);
+                sessionLoadState = 'error';
+                select.innerHTML = `<option value="">${text.session_unavailable}</option>`;
+                showFormError(text.session_error);
+                return;
+            }
+
+            select.innerHTML = '';
+            (data || []).forEach(session => {
+                const option = document.createElement('option');
+                option.value = session.id;
+                const date = new Date(`${session.event_date}T12:00:00`).toLocaleDateString('fr-FR');
+                option.textContent = `${session.title} — ${date} — ${session.venue}, ${session.city} — ${Number(session.price_amount).toLocaleString('fr-FR')} ${session.currency}`;
+                select.appendChild(option);
+            });
+
+            if (!data || data.length === 0) {
+                sessionLoadState = 'empty';
+                select.innerHTML = `<option value="">${text.no_sessions}</option>`;
+                showFormError(text.no_session_error);
+                return;
+            }
+            sessionLoadState = 'loaded';
+            select.disabled = false;
+        }
+
+        async function copyMoncashNumber() {
+            const status = document.getElementById('copy-status');
+            try {
+                if (navigator.clipboard && window.isSecureContext) {
+                    await navigator.clipboard.writeText(MONCASH_NUMBER);
+                } else {
+                    const input = document.createElement('textarea');
+                    input.value = MONCASH_NUMBER;
+                    input.setAttribute('readonly', '');
+                    input.style.position = 'fixed';
+                    input.style.opacity = '0';
+                    document.body.appendChild(input);
+                    input.select();
+                    const copied = document.execCommand('copy');
+                    input.remove();
+                    if (!copied) throw new Error('Clipboard copy was rejected');
+                }
+                status.textContent = formTranslations[currentLanguage].copied;
+                status.className = 'mt-2 text-sm text-emerald-700';
+            } catch (error) {
+                console.error('Copy MonCash number:', error);
+                status.textContent = formTranslations[currentLanguage].copy_error;
+                status.className = 'mt-2 text-sm text-red-700';
+            }
+        }
+
+        function buildWhatsAppMessage(participantName, reference) {
+            return `Bonjour ${participantName}, merci pour ton inscription à GOCONNECT IA ACADÉMIE.\nNous avons reçu ta demande. La déclaration de paiement ne confirme pas le paiement; notre équipe vérifiera les informations.\nRéf : ${reference}`;
+        }
+
+        document.getElementById('registration-form').addEventListener('submit', async function(event) {
+            event.preventDefault();
+            const submitButton = this.querySelector('button[type="submit"]');
+            const text = formTranslations[currentLanguage];
+            const errorBox = document.getElementById('form-error-box');
+            errorBox.classList.add('hidden');
+            errorBox.textContent = '';
+            if (submitButton.disabled) return;
+
+            const formData = new FormData(this);
+            const honeypot = String(formData.get('website_url') || '').trim();
+            if (honeypot) return;
+
+            const sessionId = String(formData.get('session_select') || '');
+            const firstName = String(formData.get('first_name') || '').trim();
+            const lastName = String(formData.get('last_name') || '').trim();
+            const email = String(formData.get('email') || '').trim();
+            const whatsapp = String(formData.get('whatsapp') || '').trim();
+            const city = String(formData.get('city') || '').trim();
+            const ageRange = String(formData.get('age_range') || '');
+            const profession = String(formData.get('profession') || '').trim();
+            const aiLevel = String(formData.get('ai_level') || '');
+            const goal = String(formData.get('goal') || '').trim();
+            const paymentValue = formData.get('payment_declared');
+            const consent = document.getElementById('consent').checked;
+            const phoneDigits = whatsapp.replace(/\D/g, '');
+
+            if (!sessionId) return showFormError(text.no_session_error);
+            if (!firstName || !lastName) return showFormError(text.name_error);
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return showFormError(text.email_error);
+            if (phoneDigits.length < 8) return showFormError(text.phone_error);
+            if (!city || !ageRange || !profession || !aiLevel || goal.length < 5) return showFormError(text.fields_error);
+            if (paymentValue !== 'true' && paymentValue !== 'false') return showFormError(text.payment_error);
+            if (!consent) return showFormError(text.consent_error);
+
+            submitButton.disabled = true;
+            document.getElementById('submit-label').textContent = text.sending;
+            try {
+                const { data: reference, error } = await supabaseClient.rpc('submit_goconnect_registration', {
+                    p_session_id: sessionId,
+                    p_first_name: firstName,
+                    p_last_name: lastName,
+                    p_email: email,
+                    p_whatsapp: whatsapp,
+                    p_city: city,
+                    p_age_range: ageRange,
+                    p_profession: profession,
+                    p_ai_level: aiLevel,
+                    p_goal: goal,
+                    p_consent: consent,
+                    p_payment_declared: paymentValue === 'true',
+                    p_website_url: honeypot
+                });
+                if (error) throw error;
+
+                const fullName = `${firstName} ${lastName}`;
+                document.getElementById('conf-ref-number').textContent = reference;
+                document.getElementById('whatsapp-direct-link').href =
+                    `https://wa.me/${OFFICIAL_WA_NUMBER}?text=${encodeURIComponent(buildWhatsAppMessage(fullName, reference))}`;
+                document.getElementById('form-wrapper').classList.add('hidden');
+                document.getElementById('confirmation-card').classList.remove('hidden');
+            } catch (error) {
+                console.error('Registration submission:', error);
+                showFormError(text.submit_error);
+            } finally {
+                submitButton.disabled = false;
+                document.getElementById('submit-label').textContent = formTranslations[currentLanguage].submit;
+            }
+        });
+
+        function resetFormView() {
+            document.getElementById('registration-form').reset();
+            document.getElementById('form-error-box').classList.add('hidden');
+            document.getElementById('copy-status').textContent = '';
+            document.getElementById('confirmation-card').classList.add('hidden');
+            document.getElementById('form-wrapper').classList.remove('hidden');
+            populateSessionDropdown();
+        }
+
+        window.addEventListener('DOMContentLoaded', async () => {
+            if (!window.supabase || !window.GOCONNECT_SUPABASE_URL || !window.GOCONNECT_SUPABASE_PUBLISHABLE_KEY) {
+                showFormError(formTranslations[currentLanguage].config_error);
+                document.querySelector('#registration-form button[type="submit"]').disabled = true;
+                return;
+            }
+            supabaseClient = window.supabase.createClient(
+                window.GOCONNECT_SUPABASE_URL,
+                window.GOCONNECT_SUPABASE_PUBLISHABLE_KEY
+            );
+            await populateSessionDropdown();
+        });
+    </script>
+</body>
+</html>

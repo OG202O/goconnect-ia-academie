@@ -105,7 +105,7 @@
                 </div>
 
                 <!-- Primary Header CTA -->
-                <a href="#inscription" class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-gc-yellow hover:bg-gc-yellowHover text-gc-navy font-extrabold text-xs sm:text-sm transition shadow-lg">
+                <a href="./inscription.html" class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-gc-yellow hover:bg-gc-yellowHover text-gc-navy font-extrabold text-xs sm:text-sm transition shadow-lg">
                     <span data-i18n="nav_cta">S'INSCRIRE</span>
                 </a>
             </div>
@@ -163,7 +163,7 @@
 
                         <!-- Dual Action Buttons -->
                         <div class="flex flex-col sm:flex-row gap-4 pt-3">
-                            <a href="#inscription" class="btn-cta-glow inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-gc-yellow hover:bg-gc-yellowHover text-gc-navy font-display font-extrabold text-sm sm:text-base tracking-wide transition transform hover:-translate-y-0.5 shadow-xl">
+                            <a href="./inscription.html" class="btn-cta-glow inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-gc-yellow hover:bg-gc-yellowHover text-gc-navy font-display font-extrabold text-sm sm:text-base tracking-wide transition transform hover:-translate-y-0.5 shadow-xl">
                                 <span data-i18n="hero_cta_primary">JE M'INSCRIS À LA FORMATION</span>
                                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
                             </a>
@@ -280,7 +280,7 @@
                             Pas de théorie complexe inutile : une immersion concrète de 4 heures à Jacmel pour comprendre les outils d'intelligence artificielle les plus puissants et les appliquer directement à tes objectifs.
                         </p>
                         <div class="pt-2">
-                            <a href="#inscription" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gc-teal hover:bg-cyan-400 text-gc-navy font-extrabold text-sm transition">
+                            <a href="./inscription.html" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gc-teal hover:bg-cyan-400 text-gc-navy font-extrabold text-sm transition">
                                 <span data-i18n="sec3_cta">Réserver ma place maintenant</span>
                                 <span>→</span>
                             </a>
@@ -577,7 +577,7 @@
                             <p class="font-display font-black text-3xl sm:text-4xl text-gc-yellow">1500 GDES</p>
                             <p class="text-xs text-slate-300" data-i18n="sec7_fee_note">Tarif unique transparent, sans frais cachés</p>
                         </div>
-                        <a href="#inscription" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-2xl bg-gc-yellow hover:bg-gc-yellowHover text-gc-navy font-display font-black text-base transition shadow-lg">
+                        <a href="./inscription.html" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-2xl bg-gc-yellow hover:bg-gc-yellowHover text-gc-navy font-display font-black text-base transition shadow-lg">
                             <span data-i18n="sec7_cta">RÉSERVER MA PLACE</span>
                         </a>
                     </div>
@@ -615,144 +615,11 @@
              SECTION 9 — FORMULAIRE D'INSCRIPTION + AUTOMATISATION WHATSAPP
         ====================================================================== -->
         <section id="inscription" class="py-16 sm:py-24 bg-white border-t border-slate-200">
-            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center mb-10">
-                    <span class="inline-block px-3.5 py-1 rounded-full bg-gc-yellow/30 text-gc-navy text-xs font-extrabold uppercase tracking-wider mb-3" data-i18n="sec9_tag">INSCRIPTION EN LIGNE</span>
-                    <h2 class="font-display font-black text-2xl sm:text-4xl text-gc-navy" data-i18n="sec9_title">DEMANDE D'INSCRIPTION À LA FORMATION</h2>
-                    <p class="text-slate-600 mt-2 text-sm sm:text-base" data-i18n="sec9_sub">Remplis ce formulaire pour enregistrer ta demande. Notre équipe te contactera rapidement.</p>
-                </div>
-
-                <!-- Form Container -->
-                <div id="form-wrapper" class="bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-xl">
-                    <form id="registration-form" novalidate class="space-y-5">
-                        <!-- Anti-bot Honeypot Field (Hidden from real users) -->
-                        <div class="hidden" aria-hidden="true">
-                            <label for="website_url">Ne pas remplir ce champ</label>
-                            <input type="text" id="website_url" name="website_url" tabindex="-1" autocomplete="off">
-                        </div>
-
-                        <!-- Cohort / Session Selection (Scalable for future sessions) -->
-                        <div>
-                            <label for="session_select" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="lbl_session">Session choisie *</label>
-                            <select id="session_select" name="session_select" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-800 font-medium focus:outline-none focus:ring-2 focus:ring-gc-teal">
-                                <!-- Populated dynamically from active sessions -->
-                            </select>
-                        </div>
-
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                            <!-- Nom complet -->
-                            <div>
-                                <label for="full_name" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="lbl_name">Nom complet *</label>
-                                <input type="text" id="full_name" name="full_name" required placeholder="Ex: Jean-Baptiste Pierre" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
-                            </div>
-
-                            <!-- Adresse e-mail -->
-                            <div>
-                                <label for="email" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="lbl_email">Adresse e-mail *</label>
-                                <input type="email" id="email" name="email" required placeholder="exemple@email.com" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
-                            </div>
-                        </div>
-
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                            <!-- Numéro WhatsApp -->
-                            <div>
-                                <label for="whatsapp" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="lbl_whatsapp">Numéro WhatsApp *</label>
-                                <input type="tel" id="whatsapp" name="whatsapp" required placeholder="+509 4902 5520" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
-                            </div>
-
-                            <!-- Ville de résidence -->
-                            <div>
-                                <label for="city" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="lbl_city">Ville de résidence *</label>
-                                <input type="text" id="city" name="city" required placeholder="Ex: Jacmel, Port-au-Prince..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
-                            </div>
-                        </div>
-
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                            <!-- Tranche d'âge -->
-                            <div>
-                                <label for="age_range" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="lbl_age">Tranche d'âge *</label>
-                                <select id="age_range" name="age_range" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
-                                    <option value="" data-i18n="opt_select">-- Sélectionner --</option>
-                                    <option value="18-24 ans">18 – 24 ans</option>
-                                    <option value="25-34 ans">25 – 34 ans</option>
-                                    <option value="35-44 ans">35 – 44 ans</option>
-                                    <option value="45 ans et plus">45 ans et plus</option>
-                                </select>
-                            </div>
-
-                            <!-- Profession ou activité -->
-                            <div>
-                                <label for="profession" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="lbl_prof">Profession ou activité *</label>
-                                <input type="text" id="profession" name="profession" required placeholder="Ex: Étudiant, Commerçant, Enseignant..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
-                            </div>
-                        </div>
-
-                        <!-- Niveau de connaissance en IA -->
-                        <div>
-                            <label for="ai_level" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="lbl_level">Niveau de connaissance en intelligence artificielle *</label>
-                            <select id="ai_level" name="ai_level" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal">
-                                <option value="" data-i18n="opt_select">-- Choisir ton niveau --</option>
-                                <option value="Débutant" data-i18n="lvl_beg">Débutant (Je découvre l'IA)</option>
-                                <option value="Intermédiaire" data-i18n="lvl_int">Intermédiaire (J'ai déjà testé ChatGPT/Gemini)</option>
-                                <option value="Avancé" data-i18n="lvl_adv">Avancé (J'utilise l'IA régulièrement)</option>
-                            </select>
-                        </div>
-
-                        <!-- Objectif principal -->
-                        <div>
-                            <label for="goal" class="block text-sm font-bold text-gc-navy mb-1.5" data-i18n="lbl_goal">Quel est ton principal objectif en participant à cette formation ? *</label>
-                            <textarea id="goal" name="goal" rows="3" required placeholder="Explique brièvement ce que tu souhaites accomplir grâce à cette formation..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:outline-none focus:ring-2 focus:ring-gc-teal"></textarea>
-                        </div>
-
-                        <!-- Consent Checkbox -->
-                        <div class="flex items-start gap-3 pt-1">
-                            <input type="checkbox" id="consent" name="consent" required class="mt-1 w-5 h-5 rounded border-slate-300 text-gc-teal focus:ring-gc-teal cursor-pointer">
-                            <label for="consent" class="text-xs sm:text-sm text-slate-600 leading-relaxed cursor-pointer" data-i18n="lbl_consent">
-                                J'accepte que GOCONNECT IA ACADÉMIE utilise mes informations pour traiter mon inscription et me contacter au sujet de cette formation.
-                            </label>
-                        </div>
-
-                        <!-- Inline Validation Error Box -->
-                        <div id="form-error-box" class="hidden p-4 rounded-xl bg-red-50 border border-red-200 text-red-700 text-sm font-semibold"></div>
-
-                        <!-- Submit Button -->
-                        <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-gc-yellow hover:bg-gc-yellowHover text-gc-navy font-display font-black text-base tracking-wide transition shadow-lg cursor-pointer">
-                            <span data-i18n="btn_submit">ENVOYER MON INSCRIPTION</span>
-                        </button>
-                    </form>
-                </div>
-
-                <!-- Post-Submission Confirmation Card (Hidden until valid submission) -->
-                <div id="confirmation-card" class="hidden bg-gradient-to-br from-gc-navy to-gc-blue text-white rounded-3xl p-8 sm:p-10 shadow-2xl border-2 border-gc-green text-center space-y-6">
-                    <div class="w-16 h-16 mx-auto rounded-full bg-gc-green/20 border-2 border-gc-lime text-gc-lime flex items-center justify-center text-3xl font-bold">
-                        ✓
-                    </div>
-                    <div class="space-y-2">
-                        <span class="inline-block px-3.5 py-1 rounded-full bg-amber-400/20 text-amber-300 text-xs font-extrabold uppercase tracking-wider" data-i18n="conf_status">
-                            STATUT : DEMANDE REÇUE (EN ATTENTE DE VALIDATION)
-                        </span>
-                        <h3 class="font-display font-black text-2xl sm:text-3xl" data-i18n="conf_title">Demande enregistrée avec succès !</h3>
-                    </div>
-
-                    <div class="bg-white/10 rounded-2xl p-4 max-w-md mx-auto border border-white/15">
-                        <p class="text-xs text-slate-300 uppercase" data-i18n="conf_ref_lbl">Numéro de référence unique</p>
-                        <p id="conf-ref-number" class="font-display font-black text-2xl text-gc-yellow tracking-wider mt-1">GC-2026-0000</p>
-                    </div>
-
-                    <p class="text-slate-200 max-w-xl mx-auto leading-relaxed" data-i18n="conf_message">
-                        Merci pour ton intérêt envers GOCONNECT IA ACADÉMIE ! Ta demande d'inscription a bien été reçue. Notre équipe te contactera pour les prochaines étapes.
-                    </p>
-
-                    <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
-                        <a id="whatsapp-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-display font-extrabold text-sm sm:text-base shadow-lg transition">
-                            <span>💬</span>
-                            <span data-i18n="conf_wa_btn">Finaliser le suivi sur WhatsApp</span>
-                        </a>
-                        <button type="button" onclick="resetFormView()" class="w-full sm:w-auto px-6 py-4 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm transition">
-                            <span data-i18n="conf_new_btn">Nouvelle inscription</span>
-                        </button>
-                    </div>
-                </div>
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-gc-yellow/30 text-gc-navy text-xs font-extrabold uppercase tracking-wider mb-3" data-i18n="registration_cta_tag">INSCRIPTION EN LIGNE</span>
+                <h2 class="font-display font-black text-2xl sm:text-4xl text-gc-navy" data-i18n="registration_cta_title">PRÊT À T'INSCRIRE ?</h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base" data-i18n="registration_cta_text">Complète le formulaire sur notre page d'inscription dédiée.</p>
+                <a href="./inscription.html" class="mt-6 inline-flex items-center justify-center px-8 py-4 rounded-2xl bg-gc-yellow hover:bg-gc-yellowHover text-gc-navy font-display font-black text-base transition shadow-lg" data-i18n="registration_cta_button">S'INSCRIRE</a>
             </div>
         </section>
 
@@ -897,7 +764,7 @@
                 </div>
 
                 <div class="pt-4">
-                    <a href="#inscription" class="btn-cta-glow inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-gc-yellow hover:bg-gc-yellowHover text-gc-navy font-display font-black text-base sm:text-lg transition shadow-2xl">
+                    <a href="./inscription.html" class="btn-cta-glow inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-gc-yellow hover:bg-gc-yellowHover text-gc-navy font-display font-black text-base sm:text-lg transition shadow-2xl">
                         <span data-i18n="sec12_cta">JE M'INSCRIS MAINTENANT</span>
                         <span>→</span>
                     </a>
@@ -1013,7 +880,7 @@
 
                 <!-- Filters & Actions Bar -->
                 <div class="flex flex-col lg:flex-row gap-3 justify-between items-stretch lg:items-center bg-slate-50 p-4 rounded-2xl border border-slate-200">
-                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 flex-1">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 flex-1">
                         <input type="text" id="admin-search" oninput="renderAdminTable()" placeholder="Rechercher nom, réf, WhatsApp..." class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm">
                         <select id="admin-filter-status" onchange="renderAdminTable()" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm">
                             <option value="ALL">Tous les statuts</option>
@@ -1022,6 +889,11 @@
                             <option value="En attente de paiement">En attente de paiement</option>
                             <option value="Confirmée">Confirmée</option>
                             <option value="Annulée">Annulée</option>
+                        </select>
+                        <select id="admin-filter-payment" onchange="renderAdminTable()" class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm">
+                            <option value="ALL">Toutes les déclarations de paiement</option>
+                            <option value="true">A déclaré avoir payé : Oui</option>
+                            <option value="false">A déclaré avoir payé : Non</option>
                         </select>
                         <input type="text" id="admin-filter-city" oninput="renderAdminTable()" placeholder="Filtrer par ville..." class="px-3.5 py-2.5 rounded-xl bg-white border border-slate-300 text-sm">
                     </div>
@@ -1053,6 +925,7 @@
                             <tr>
                                 <th class="p-3.5">Réf & Date</th>
                                 <th class="p-3.5">Participant</th>
+                                <th class="p-3.5">Paiement déclaré</th>
                                 <th class="p-3.5">Ville & Profil</th>
                                 <th class="p-3.5">Objectif & Note Admin</th>
                                 <th class="p-3.5">Statut</th>
@@ -1161,7 +1034,7 @@
                 sec8_title: "COMMENT S'INSCRIRE EN 3 ÉTAPES ?",
                 step1_badge: "ÉTAPE 1",
                 step1_t: "REMPLIR LE FORMULAIRE",
-                step1_d: "Le participant fournit ses informations personnelles ci-dessous et confirme son intérêt pour la session.",
+                step1_d: "Le participant fournit ses informations personnelles sur la page d'inscription et choisit une session.",
                 step2_badge: "ÉTAPE 2",
                 step2_t: "RECEVOIR LES INFORMATIONS",
                 step2_d: "L'équipe GOCONNECT contacte le participant (via WhatsApp ou e-mail) pour lui communiquer les modalités de confirmation et de paiement.",
@@ -1171,6 +1044,10 @@
                 sec9_tag: "INSCRIPTION EN LIGNE",
                 sec9_title: "DEMANDE D'INSCRIPTION À LA FORMATION",
                 sec9_sub: "Remplis ce formulaire pour enregistrer ta demande. Notre équipe te contactera rapidement.",
+                registration_cta_tag: "INSCRIPTION EN LIGNE",
+                registration_cta_title: "PRÊT À T'INSCRIRE ?",
+                registration_cta_text: "Complète le formulaire sur notre page d'inscription dédiée.",
+                registration_cta_button: "S'INSCRIRE",
                 lbl_session: "Session choisie *",
                 lbl_name: "Nom complet *",
                 lbl_email: "Adresse e-mail *",
@@ -1206,7 +1083,7 @@
                 faq6_q: "6. Quand aura-t-elle lieu ?",
                 faq6_a: "Le <strong>Dimanche 27 décembre 2026</strong>, de <strong>10h AM à 2h PM</strong>.",
                 faq7_q: "7. Comment confirmer mon inscription ?",
-                faq7_a: "Remplis le formulaire d'inscription sur cette page. L'équipe GOCONNECT te contactera pour te communiquer les modalités de confirmation.",
+                faq7_a: "Remplis le formulaire sur la page d'inscription. L'équipe GOCONNECT te contactera pour te communiquer les modalités de confirmation.",
                 faq8_q: "8. Comment contacter l'équipe ?",
                 sec12_title: "LE MEILLEUR MOMENT POUR APPRENDRE À UTILISER L'IA, C'EST MAINTENANT.",
                 sec12_text: "Les outils évoluent. Les opportunités aussi. Développe tes compétences, découvre de nouvelles méthodes de travail et prépare-toi à utiliser l'intelligence artificielle dans tes projets.",
@@ -1296,7 +1173,7 @@
                 sec8_title: "KIJAN POU W ENSKRI NAN 3 ETAP ?",
                 step1_badge: "ETAP 1",
                 step1_t: "RANPLI FÒMILÈ A",
-                step1_d: "Patisipan an bay enfòmasyon pèsonèl li anba a epi konfime enterè li pou sesyon an.",
+                step1_d: "Patisipan an bay enfòmasyon pèsonèl li sou paj enskripsyon an epi li chwazi yon sesyon.",
                 step2_badge: "ETAP 2",
                 step2_t: "RESEVWA ENFÒMASYON YO",
                 step2_d: "Ekip GOCONNECT la kontakte patisipan an (sou WhatsApp oswa imèl) pou ba li modalite konfimasyon ak peman.",
@@ -1306,6 +1183,10 @@
                 sec9_tag: "ENSKRIPSYON AN LIY",
                 sec9_title: "DEMANN ENSKRIPSYON NAN FÒMASYON AN",
                 sec9_sub: "Ranpli fòmilè sa a pou anrejistre demann ou. Ekip nou an ap kontakte w rapid.",
+                registration_cta_tag: "ENSKRIPSYON AN LIY",
+                registration_cta_title: "OU PARE POU ENSKRI ?",
+                registration_cta_text: "Ranpli fòmilè a sou paj enskripsyon espesyal la.",
+                registration_cta_button: "ENSKRI",
                 lbl_session: "Sesyon ou chwazi *",
                 lbl_name: "Non konplè *",
                 lbl_email: "Adrès imèl *",
@@ -1341,7 +1222,7 @@
                 faq6_q: "6. Ki lè l ap fèt ?",
                 faq6_a: "<strong>Dimanch 27 desanm 2026</strong>, soti <strong>10h AM rive 2h PM</strong>.",
                 faq7_q: "7. Kijan pou m konfime enskripsyon mwen ?",
-                faq7_a: "Ranpli fòmilè enskripsyon an sou paj sa a. Ekip GOCONNECT la ap kontakte w pou ba w modalite konfimasyon yo.",
+                faq7_a: "Ranpli fòmilè a sou paj enskripsyon an. Ekip GOCONNECT la ap kontakte w pou ba w modalite konfimasyon yo.",
                 faq8_q: "8. Kijan pou m kontakte ekip la ?",
                 sec12_title: "PI BON MOMAN POU W APRANN ITILIZE IA, SE KOUNYE A.",
                 sec12_text: "Zouti yo ap evolye. Opòtinite yo tou. Devlope konpetans ou, dekouvri nouvo metòd travay epi prepare w pou w itilize entèlijans atifisyèl nan pwojè w yo.",
@@ -1382,116 +1263,11 @@
             GOCONNECT_SUPABASE_URL,
             GOCONNECT_SUPABASE_PUBLISHABLE_KEY
         );
-        let sessionsList = [];
         let registrationsDB = [];
         let adminAuthenticated = false;
 
-        async function populateSessionDropdown() {
-            const select = document.getElementById('session_select');
-            select.innerHTML = '<option value="">Chargement des sessions…</option>';
-            const { data, error } = await supabaseClient
-                .from('training_sessions')
-                .select('id,title,event_date,start_time,end_time,venue,city,price_amount,currency')
-                .eq('is_active', true)
-                .order('event_date', { ascending: true });
-            if (error) {
-                select.innerHTML = '<option value="">Sessions indisponibles — réessayez plus tard</option>';
-                console.error('Supabase sessions:', error);
-                return;
-            }
-            sessionsList = data || [];
-            select.innerHTML = '';
-            sessionsList.forEach(session => {
-                const option = document.createElement('option');
-                option.value = session.id;
-                const date = new Date(`${session.event_date}T12:00:00`).toLocaleDateString('fr-FR');
-                option.textContent = `${session.title} — ${date} — ${session.venue}, ${session.city} — ${Number(session.price_amount).toLocaleString('fr-FR')} ${session.currency}`;
-                select.appendChild(option);
-            });
-            if (!sessionsList.length) select.innerHTML = '<option value="">Aucune session ouverte</option>';
-        }
-
         function buildWhatsAppMessage(participantName, reference='') {
             return `Bonjour ${participantName}, merci pour ton intérêt envers GOCONNECT IA ACADÉMIE.\nNous avons bien reçu ta demande d'inscription à la formation IA + CASHFLOW du 27 décembre 2026 à Jacmel.\nNotre équipe reste disponible pour t'accompagner dans les prochaines étapes.${reference ? `\nRéf : ${reference}` : ''}\nGOCONNECT IA ACADÉMIE — Apprendre, innover et entreprendre.`;
-        }
-
-        document.getElementById('registration-form').addEventListener('submit', async function(e) {
-            e.preventDefault();
-            const submitButton = this.querySelector('button[type="submit"]');
-            const errorBox = document.getElementById('form-error-box');
-            errorBox.classList.add('hidden');
-            errorBox.textContent = '';
-            if (submitButton.disabled) return;
-
-            const honeypot = document.getElementById('website_url').value;
-            if (honeypot.trim() !== '') return;
-
-            const sessionId = document.getElementById('session_select').value;
-            const fullName = document.getElementById('full_name').value.trim();
-            const email = document.getElementById('email').value.trim();
-            const whatsapp = document.getElementById('whatsapp').value.trim();
-            const city = document.getElementById('city').value.trim();
-            const ageRange = document.getElementById('age_range').value.trim();
-            const profession = document.getElementById('profession').value.trim();
-            const aiLevel = document.getElementById('ai_level').value.trim();
-            const goal = document.getElementById('goal').value.trim();
-            const consent = document.getElementById('consent').checked;
-
-            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-            const phoneDigits = whatsapp.replace(/\D/g, '');
-            if (!sessionId) return showFormError(currentLang === 'fr' ? 'Aucune session disponible pour le moment.' : 'Pa gen sesyon ki disponib kounye a.');
-            if (!fullName || fullName.length < 3) return showFormError(currentLang === 'fr' ? 'Veuillez entrer votre nom complet.' : 'Tanpri antre non konplè ou.');
-            if (!emailRegex.test(email)) return showFormError(currentLang === 'fr' ? 'Veuillez entrer une adresse e-mail valide.' : 'Tanpri antre yon adrès imèl ki valid.');
-            if (phoneDigits.length < 8) return showFormError(currentLang === 'fr' ? 'Veuillez entrer un numéro WhatsApp valide (au moins 8 chiffres).' : 'Tanpri antre yon nimewo WhatsApp ki valid.');
-            if (!city || !ageRange || !profession || !aiLevel || !goal) return showFormError(currentLang === 'fr' ? 'Veuillez remplir tous les champs obligatoires.' : 'Tanpri ranpli tout chan obligatwa yo.');
-            if (!consent) return showFormError(currentLang === 'fr' ? 'Veuillez cocher la case de consentement pour envoyer votre demande.' : 'Tanpri koche kaz konsantman an pou voye demann ou an.');
-
-            submitButton.disabled = true;
-            const previousButtonText = submitButton.innerText;
-            submitButton.innerText = currentLang === 'fr' ? 'ENVOI EN COURS…' : 'AP VOYE…';
-            try {
-                const { data: reference, error } = await supabaseClient.rpc('submit_goconnect_registration', {
-                    p_session_id: sessionId,
-                    p_full_name: fullName,
-                    p_email: email,
-                    p_whatsapp: whatsapp,
-                    p_city: city,
-                    p_age_range: ageRange,
-                    p_profession: profession,
-                    p_ai_level: aiLevel,
-                    p_goal: goal,
-                    p_consent: consent,
-                    p_website_url: honeypot
-                });
-                if (error) throw error;
-                document.getElementById('conf-ref-number').textContent = reference;
-                const waText = encodeURIComponent(buildWhatsAppMessage(fullName, reference));
-                document.getElementById('whatsapp-direct-link').href = `https://wa.me/${OFFICIAL_WA_NUMBER}?text=${waText}`;
-                document.getElementById('form-wrapper').classList.add('hidden');
-                document.getElementById('confirmation-card').classList.remove('hidden');
-                if (adminAuthenticated) await loadAdminRegistrations();
-            } catch (error) {
-                console.error('Registration submission:', error);
-                showFormError(currentLang === 'fr'
-                    ? 'Impossible d’enregistrer votre demande pour le moment. Vérifiez votre connexion puis réessayez.'
-                    : 'Nou pa kapab anrejistre demann ou an kounye a. Verifye koneksyon ou epi eseye ankò.');
-            } finally {
-                submitButton.disabled = false;
-                submitButton.innerText = previousButtonText;
-            }
-        });
-
-        function showFormError(msg) {
-            const errorBox = document.getElementById('form-error-box');
-            errorBox.textContent = msg;
-            errorBox.classList.remove('hidden');
-        }
-
-        function resetFormView() {
-            document.getElementById('registration-form').reset();
-            document.getElementById('confirmation-card').classList.add('hidden');
-            document.getElementById('form-wrapper').classList.remove('hidden');
-            populateSessionDropdown();
         }
 
         // -------------------------------------------------------------------
@@ -1571,7 +1347,7 @@
             }
             const { data, error } = await supabaseClient
                 .from('registrations')
-                .select('id,reference,created_at,full_name,email,whatsapp,city,age_range,profession,ai_level,goal,status,admin_note,training_sessions(title)')
+                .select('id,reference,created_at,full_name,first_name,last_name,payment_declared,email,whatsapp,city,age_range,profession,ai_level,goal,status,admin_note,training_sessions(title)')
                 .order('created_at', { ascending: false });
             if (error) {
                 console.error('Load registrations:', error);
@@ -1581,7 +1357,11 @@
             registrationsDB = (data || []).map(r => ({
                 id: r.id, ref: r.reference,
                 createdAt: new Date(r.created_at).toLocaleString('fr-FR'),
-                session: r.training_sessions?.title || '', fullName: r.full_name,
+                session: r.training_sessions?.title || '',
+                firstName: r.first_name || '',
+                lastName: r.last_name || '',
+                fullName: [r.first_name, r.last_name].filter(Boolean).join(' ') || r.full_name,
+                paymentDeclared: r.payment_declared,
                 email: r.email, whatsapp: r.whatsapp, city: r.city,
                 ageRange: r.age_range, profession: r.profession, aiLevel: r.ai_level,
                 goal: r.goal, status: r.status, adminNote: r.admin_note || ''
@@ -1609,15 +1389,17 @@
             updateAdminNotification();
             const searchVal = document.getElementById('admin-search').value.toLowerCase().trim();
             const statusVal = document.getElementById('admin-filter-status').value;
+            const paymentVal = document.getElementById('admin-filter-payment').value;
             const cityVal = document.getElementById('admin-filter-city').value.toLowerCase().trim();
             const filtered = registrationsDB.filter(item => {
                 const matchSearch = !searchVal || [item.fullName,item.ref,item.whatsapp,item.email].some(v => (v || '').toLowerCase().includes(searchVal));
-                return matchSearch && (statusVal === 'ALL' || item.status === statusVal) && (!cityVal || item.city.toLowerCase().includes(cityVal));
+                const matchPayment = paymentVal === 'ALL' || String(item.paymentDeclared) === paymentVal;
+                return matchSearch && matchPayment && (statusVal === 'ALL' || item.status === statusVal) && (!cityVal || item.city.toLowerCase().includes(cityVal));
             });
             const tbody = document.getElementById('admin-table-body');
             tbody.innerHTML = '';
             if (!filtered.length) {
-                tbody.innerHTML = '<tr><td colspan="6" class="p-8 text-center text-slate-500">Aucune inscription trouvée pour le moment.</td></tr>';
+                tbody.innerHTML = '<tr><td colspan="7" class="p-8 text-center text-slate-500">Aucune inscription trouvée pour le moment.</td></tr>';
                 return;
             }
             const statuses = ['Nouvelle', 'Contactée', 'En attente de paiement', 'Confirmée', 'Annulée'];
@@ -1627,9 +1409,13 @@
                 const phone = item.whatsapp.replace(/\D/g, '');
                 const waUrl = `https://wa.me/${phone}?text=${encodeURIComponent(buildWhatsAppMessage(item.fullName,item.ref))}`;
                 const options = statuses.map(st => `<option value="${st}" ${item.status === st ? 'selected' : ''}>${st}</option>`).join('');
+                const participantName = item.firstName || item.lastName
+                    ? `<p class="text-xs"><span class="font-semibold">Prénom :</span> ${escapeHTML(item.firstName || '—')}</p><p class="text-xs"><span class="font-semibold">Nom :</span> ${escapeHTML(item.lastName || '—')}</p>`
+                    : `<p class="font-bold text-gc-navy">${escapeHTML(item.fullName)}</p>`;
                 tr.innerHTML = `
                     <td class="p-3.5 whitespace-nowrap"><span class="font-display font-black text-xs text-gc-navy block">${escapeHTML(item.ref)}</span><span class="text-[11px] text-slate-400">${escapeHTML(item.createdAt)}</span></td>
-                    <td class="p-3.5"><p class="font-bold text-gc-navy">${escapeHTML(item.fullName)}</p><p class="text-xs text-slate-500">${escapeHTML(item.email)}</p><p class="text-xs font-semibold text-emerald-700 mt-0.5">${escapeHTML(item.whatsapp)}</p></td>
+                    <td class="p-3.5">${participantName}<p class="text-xs text-slate-500">${escapeHTML(item.email)}</p><p class="text-xs font-semibold text-emerald-700 mt-0.5">${escapeHTML(item.whatsapp)}</p><p class="mt-1 text-[11px] text-slate-500">Formation : ${escapeHTML(item.session)}</p></td>
+                    <td class="p-3.5">${item.paymentDeclared === true ? '<span class="font-bold text-emerald-700">Oui</span><p class="text-[11px] text-slate-500">Déclaration du participant</p>' : item.paymentDeclared === false ? '<span class="font-bold text-amber-700">Non</span><p class="text-[11px] text-slate-500">Déclaration du participant</p>' : '<span class="text-slate-500">Non renseigné</span>'}</td>
                     <td class="p-3.5"><p class="font-semibold text-slate-800">${escapeHTML(item.city)}</p><p class="text-xs text-slate-500">${escapeHTML(item.profession)} • ${escapeHTML(item.ageRange)}</p><span class="inline-block mt-1 px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-semibold">Niveau : ${escapeHTML(item.aiLevel)}</span></td>
                     <td class="p-3.5 max-w-xs"><p class="text-xs text-slate-600 italic mb-2">"${escapeHTML(item.goal)}"</p><input type="text" value="${escapeHTML(item.adminNote)}" onchange="updateAdminNote('${item.ref}', this.value)" placeholder="Ajouter une note admin…" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-200 text-xs bg-slate-50 focus:bg-white"></td>
                     <td class="p-3.5"><select onchange="updateParticipantStatus('${item.ref}', this.value)" class="px-2.5 py-1.5 rounded-xl text-xs font-bold border border-slate-200">${options}</select></td>
@@ -1667,8 +1453,8 @@
             if (!adminAuthenticated) return;
             if (!registrationsDB.length) await loadAdminRegistrations();
             if (!registrationsDB.length) return;
-            const headers = ['Reference','Date_Inscription','Session','Nom_Complet','Email','WhatsApp','Ville','Tranche_Age','Profession','Niveau_IA','Objectif','Statut','Note_Admin'];
-            const rows = registrationsDB.map(r => [r.ref,r.createdAt,r.session,r.fullName,r.email,r.whatsapp,r.city,r.ageRange,r.profession,r.aiLevel,r.goal,r.status,r.adminNote]
+            const headers = ['Reference','Date_Inscription','Session','Prenom','Nom','Nom_Complet','Email','Telephone','Paiement_Declare','Ville','Tranche_Age','Profession','Niveau_IA','Objectif','Statut','Note_Admin'];
+            const rows = registrationsDB.map(r => [r.ref,r.createdAt,r.session,r.firstName,r.lastName,r.fullName,r.email,r.whatsapp,r.paymentDeclared === true ? 'Oui' : r.paymentDeclared === false ? 'Non' : '',r.city,r.ageRange,r.profession,r.aiLevel,r.goal,r.status,r.adminNote]
                 .map(val => `"${String(val || '').replace(/"/g, '""')}"`).join(','));
             const blob = new Blob(["\uFEFF" + [headers.join(','),...rows].join('\n')], {type:'text/csv;charset=utf-8;'});
             const url = URL.createObjectURL(blob);
@@ -1679,10 +1465,9 @@
 
         window.addEventListener('DOMContentLoaded', async () => {
             if (!window.supabase || !window.GOCONNECT_SUPABASE_URL || !window.GOCONNECT_SUPABASE_PUBLISHABLE_KEY) {
-                showFormError('La configuration Supabase est manquante. Consultez supabase-config.js.');
+                console.error('La configuration Supabase est manquante. Consultez supabase-config.js.');
                 return;
             }
-            await populateSessionDropdown();
             const { data: { session } } = await supabaseClient.auth.getSession();
             if (session && await isCurrentUserAdmin()) adminAuthenticated = true;
             supabaseClient.auth.onAuthStateChange((_event, sessionNow) => {
@@ -1701,10 +1486,6 @@
                 .replace(/"/g, '&quot;');
         }
 
-        // Initialize on load
-        window.addEventListener('DOMContentLoaded', () => {
-            populateSessionDropdown();
-        });
     </script>
 </body>
 </html>

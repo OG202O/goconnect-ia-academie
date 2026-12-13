@@ -9,6 +9,8 @@ Site HTML/CSS/JavaScript pour l'inscription à la formation IA + CASHFLOW, conne
 3. Ouvrir `http://localhost:5500`.
 4. Ne pas ouvrir le fichier directement en `file://`.
 
+La page indépendante `inscription.html` est accessible depuis les boutons d'inscription de la page d'accueil.
+
 ## Configuration Supabase Auth
 
 Dans Supabase → Authentication → URL Configuration, ajouter les redirections autorisées :
