@@ -355,17 +355,20 @@
             sessionLoadState = 'loading';
             select.disabled = true;
             select.innerHTML = `<option value="">${text.session_loading}</option>`;
-            const { data, error } = await supabaseClient
-                .from('training_sessions')
-                .select('id,title,event_date,start_time,end_time,venue,city,price_amount,currency')
-                .eq('is_active', true)
-                .order('event_date', { ascending: true });
-
-            if (error) {
+            let data = null;
+            try {
+                const result = await supabaseClient
+                    .from('training_sessions')
+                    .select('id,title,event_date,start_time,end_time,venue,city,price_amount,currency')
+                    .eq('is_active', true)
+                    .order('event_date', { ascending: true });
+                if (result.error) throw result.error;
+                data = result.data;
+            } catch (error) {
                 console.error('Supabase sessions:', error);
                 sessionLoadState = 'error';
-                select.innerHTML = `<option value="">${text.session_unavailable}</option>`;
-                showFormError(text.session_error);
+                select.innerHTML = `<option value="">${formTranslations[currentLanguage].session_unavailable}</option>`;
+                showFormError(formTranslations[currentLanguage].session_error);
                 return;
             }
 
