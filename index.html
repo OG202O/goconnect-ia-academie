@@ -1259,10 +1259,19 @@
         // 2. SUPABASE DATA LAYER — persistent registrations and sessions
         // -------------------------------------------------------------------
         const OFFICIAL_WA_NUMBER = "50949025520";
-        const supabaseClient = window.supabase.createClient(
-            GOCONNECT_SUPABASE_URL,
-            GOCONNECT_SUPABASE_PUBLISHABLE_KEY
-        );
+        // Fail safely if the CDN or public configuration is unavailable.
+        const supabaseClient = (
+            window.supabase &&
+            window.GOCONNECT_SUPABASE_URL &&
+            window.GOCONNECT_SUPABASE_PUBLISHABLE_KEY
+        ) ? window.supabase.createClient(
+            window.GOCONNECT_SUPABASE_URL,
+            window.GOCONNECT_SUPABASE_PUBLISHABLE_KEY
+        ) : null;
+
+        if (!supabaseClient) {
+            console.error('Supabase client unavailable: verify the Supabase JS CDN and supabase-config.js.');
+        }
         let registrationsDB = [];
         let adminAuthenticated = false;
 
@@ -1274,6 +1283,7 @@
         // 3. SECURE ADMIN WORKSPACE — Supabase Auth + database RLS
         // -------------------------------------------------------------------
         async function isCurrentUserAdmin() {
+            if (!supabaseClient) return false;
             const { data, error } = await supabaseClient.rpc('is_goconnect_admin');
             if (error) {
                 console.error('Admin authorization:', error);
@@ -1464,8 +1474,11 @@
         }
 
         window.addEventListener('DOMContentLoaded', async () => {
-            if (!window.supabase || !window.GOCONNECT_SUPABASE_URL || !window.GOCONNECT_SUPABASE_PUBLISHABLE_KEY) {
-                console.error('La configuration Supabase est manquante. Consultez supabase-config.js.');
+            if (!supabaseClient) {
+                const loginError = document.getElementById('admin-login-error');
+                loginError.textContent = 'Service Supabase indisponible. Vérifiez la connexion Internet et rechargez la page.';
+                loginError.classList.remove('hidden');
+                document.querySelector('#admin-login-form button[type="submit"]').disabled = true;
                 return;
             }
             const { data: { session } } = await supabaseClient.auth.getSession();
